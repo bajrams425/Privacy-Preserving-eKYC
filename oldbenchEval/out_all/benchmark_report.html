@@ -1,0 +1,134 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>KYC + Liveness Benchmarks — Evaluation Report</title>
+<style>
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 24px; }
+h1, h2, h3 { margin: 0.4em 0; }
+.summary-table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.summary-table th, .summary-table td { border-bottom: 1px solid #ddd; padding: 8px; text-align: right; }
+.summary-table th:first-child, .summary-table td:first-child { text-align: left; }
+.small { color: #666; font-size: 12px; }
+.code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background:#f7f7f7; padding:2px 6px; border-radius:4px; }
+hr { border: none; border-top: 1px solid #eee; margin: 24px 0; }
+</style>
+</head>
+<body>
+<h1>KYC + Liveness Benchmarks — Evaluation Report</h1>
+<div class="small">Generated: 2025-09-03 18:16 UTC</div>
+
+<h2>Discovered Files</h2>
+<p>benchmark_kyc_multi_results_A.csv<br>benchmark_kyc_multi_results_B.csv<br>benchmark_kyc_multi_results_C.csv<br>benchmark_kyc_results_single.csv<br>benchmark_sgx_results_multi_A.csv<br>benchmark_sgx_results_multi_B.csv<br>benchmark_sgx_results_multi_C.csv<br>benchmark_sgx_results_single.csv<br>benchmark_results_A_liveness_multi.csv<br>benchmark_results_B_liveness_multi.csv<br>benchmark_results_C_liveness_multi.csv<br>results_benchmark_liveness_single.csv<br>benchmark_sgx_gesture_results_liveness_multi.csv<br>benchmark_sgx_gesture_results_liveness_single.csv</p>
+
+<h2>Summary Statistics</h2>
+<table class="dataframe summary-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Scenario</th>
+      <th>Rows</th>
+      <th>Mean elapsed</th>
+      <th>Std dev</th>
+      <th>Min</th>
+      <th>P50</th>
+      <th>P90</th>
+      <th>P95</th>
+      <th>P99</th>
+      <th>Max</th>
+      <th>Success rate</th>
+      <th>Gesture pass rate</th>
+      <th>Liveness pass rate</th>
+      <th>CPU avg (cpu_percent_avg)</th>
+      <th>RAM peak (ram_mb_peak)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Liveness+Gesture | SGX | Single-thread</td>
+      <td>1100</td>
+      <td>10.5173</td>
+      <td>6.80152</td>
+      <td>1.35317</td>
+      <td>6.71276</td>
+      <td>19.924</td>
+      <td>20.1198</td>
+      <td>20.5732</td>
+      <td>32.2544</td>
+      <td>16.27%</td>
+      <td>84.09%</td>
+      <td>19.35%</td>
+      <td>0.2736</td>
+      <td>20.89</td>
+    </tr>
+    <tr>
+      <td>Liveness+Gesture | SGX | Multi-thread</td>
+      <td>6000</td>
+      <td>19.2231</td>
+      <td>350.545</td>
+      <td>1.54608</td>
+      <td>9.13559</td>
+      <td>26.4149</td>
+      <td>27.5854</td>
+      <td>28.1401</td>
+      <td>15691.4</td>
+      <td>16.17%</td>
+      <td>83.06%</td>
+      <td>19.47%</td>
+      <td>0.214517</td>
+      <td>21.94</td>
+    </tr>
+    <tr>
+      <td>KYC | SGX | Multi-thread</td>
+      <td>6000</td>
+      <td>42.1387</td>
+      <td>618.681</td>
+      <td>0.0001805</td>
+      <td>18.0344</td>
+      <td>66.0248</td>
+      <td>69.2689</td>
+      <td>83.6039</td>
+      <td>25829.4</td>
+      <td>96.47%</td>
+      <td></td>
+      <td></td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>KYC | SGX | Single-thread</td>
+      <td>2000</td>
+      <td>76.6234</td>
+      <td>2894.03</td>
+      <td>0.0005045</td>
+      <td>12.9651</td>
+      <td>23.6372</td>
+      <td>24.0241</td>
+      <td>28.2834</td>
+      <td>129436</td>
+      <td>100.00%</td>
+      <td></td>
+      <td></td>
+      <td>8.90199</td>
+      <td>41.24</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+<h2>Cross-Scenario Comparisons</h2>
+<div style="margin:12px 0;"><img src="report_images/mean_elapsed_by_scenario.png" style="max-width:100%;"></div><div style="margin:12px 0;"><img src="report_images/p95_elapsed_by_scenario.png" style="max-width:100%;"></div><div style="margin:12px 0;"><img src="report_images/cpu_avg_by_scenario.png" style="max-width:100%;"></div><div style="margin:12px 0;"><img src="report_images/ram_peak_by_scenario.png" style="max-width:100%;"></div>
+
+<hr>
+<h2>Per-Scenario Distributions</h2>
+<div style="margin:12px 0;"><img src="report_images/kyc--sgx--multi-thread-hist.png" style="max-width:100%;"></div><div style="margin:12px 0;"><img src="report_images/kyc--sgx--single-thread-hist.png" style="max-width:100%;"></div><div style="margin:12px 0;"><img src="report_images/liveness-gesture--sgx--multi-thread-hist.png" style="max-width:100%;"></div><div style="margin:12px 0;"><img src="report_images/liveness-gesture--sgx--single-thread-hist.png" style="max-width:100%;"></div>
+
+<hr>
+<h2>Notes</h2>
+<ul>
+<li>Statistics computed on <span class="code">elapsed_time</span>. If missing, derived from <span class="code">end_time - start_time</span> when available.</li>
+<li>Histograms show vertical markers for <b>min</b>, <b>p95</b>, and <b>max</b>; a textbox shows standard deviation.</li>
+<li>Success/Pass and Liveness/Gesture rates appear when the respective columns are present.</li>
+<li>CPU average and RAM peak are included when available (preferring <span class="code">cpu_percent_avg</span> and <span class="code">ram_mb_peak</span> where present).</li>
+</ul>
+</body>
+</html>

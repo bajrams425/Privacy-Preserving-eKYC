@@ -1,0 +1,1326 @@
+﻿iteration,face_used,expected,status,passed,zkp,error_msg,start_time,end_time,elapsed_time,cpu_percent,ram_mb_peak,ram_mb,,
+1,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:24:18.406407,2025-09-03T10:24:27.005382,8.5983751,0.72,37.3,2740.431,,
+2,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:24:27.019983,2025-09-03T10:24:27.020991,0.0007918,0,37.2,2733.084,, 
+3,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:24:27.127827,2025-09-03T10:24:44.791855,17.6638568,0.26,38.91,2858.7177,,
+4,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:24:44.870942,2025-09-03T10:25:00.628861,15.7582384,0.79,38.95,2861.6565,,
+5,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:25:00.649518,2025-09-03T10:25:00.650518,0.0005558,0,37.33,2742.6351,,
+6,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:25:00.759182,2025-09-03T10:25:19.661287,18.9024396,0.49,38.91,2858.7177,,
+7,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:25:19.715277,2025-09-03T10:25:34.791042,15.0757069,0.41,38.89,2857.2483,,
+8,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:25:34.815112,2025-09-03T10:25:34.816579,0.0006522,0,37.27,2738.2269,,
+9,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:25:34.924711,2025-09-03T10:25:49.827575,14.9022906,0.73,38.86,2855.0442,,
+10,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:25:49.885197,2025-09-03T10:26:04.450110,14.5640757,0.32,38.89,2857.2483,,
+11,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:26:04.541757,2025-09-03T10:26:17.829425,13.2878708,0.23,38.9,2857.983,,
+12,test_face.jpg,TRUE,,,,,2025-09-03T10:26:17.927646,2025-09-03T10:26:18.001588,0.0741653,28.7,37.29,2739.6963,,
+13,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:26:18.032660,2025-09-03T10:26:18.032660,0.0006723,0,37.29,2739.6963,,
+14,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:26:18.142635,2025-09-03T10:26:33.173687,15.0311925,0.51,38.88,2856.5136,,
+15,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:26:33.174686,2025-09-03T10:26:46.274721,13.0996677,0.71,38.88,2856.5136,,
+16,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:26:46.325561,2025-09-03T10:26:46.326566,0.0006156,0,37.18,2731.6146,,
+17,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:26:46.435171,2025-09-03T10:26:46.436657,0.000596,0,37.18,2731.6146,,
+18,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:26:46.544438,2025-09-03T10:27:00.725011,14.1799601,0.88,40.12,2947.6164,,
+19,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:27:00.771469,2025-09-03T10:27:00.772469,0.0007214,0,37.18,2731.6146,,
+20,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:27:00.882117,2025-09-03T10:27:14.701304,13.8188681,0.3,40.12,2947.6164,,
+21,test_face.jpg,TRUE,,,,,2025-09-03T10:27:14.749386,2025-09-03T10:27:14.794637,0.0453362,43,37.62,2763.9414,,
+22,test_face.jpg,TRUE,,,,,2025-09-03T10:27:14.861088,2025-09-03T10:27:14.907312,0.0462851,43,37.62,2763.9414,,
+23,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:27:14.969371,2025-09-03T10:27:28.180600,13.2109552,0.35,38.89,2857.2483,,
+24,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:27:28.193116,2025-09-03T10:27:41.371056,13.1781637,0.44,38.89,2857.2483,,
+25,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:27:41.395102,2025-09-03T10:27:54.271359,12.8755388,0.48,38.89,2857.2483,,
+26,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:27:54.305642,2025-09-03T10:27:54.307110,0.0007468,0,37.18,2731.6146,,
+27,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:27:54.414043,2025-09-03T10:27:54.415042,0.0006206,0,37.18,2731.6146,,
+28,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:27:54.524565,2025-09-03T10:27:54.525652,0.0009652,0,37.18,2731.6146,,
+29,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:27:54.632726,2025-09-03T10:28:07.681017,13.0483527,0.24,38.89,2857.2483,,
+30,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:28:07.744040,2025-09-03T10:28:21.015764,13.2730085,0.59,38.89,2857.2483,,
+31,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:28:21.089962,2025-09-03T10:28:36.852278,15.7622399,0.6,38.77,2848.4319,,
+32,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:28:36.910246,2025-09-03T10:28:36.911249,0.0005966,0,37.19,2732.3493,,
+33,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:28:37.018363,2025-09-03T10:28:52.706994,15.6878594,0.79,38.77,2848.4319,,
+34,test_face.jpg,TRUE,,,,,2025-09-03T10:28:52.817708,2025-09-03T10:28:52.874845,0.0573007,42.6,37.19,2732.3493,,
+35,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:28:52.929248,2025-09-03T10:28:52.929248,0.0007568,0,37.19,2732.3493,,
+36,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:28:53.039081,2025-09-03T10:29:08.460665,15.4218625,0.73,38.89,2857.2483,,
+37,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:29:08.482887,2025-09-03T10:29:08.483886,0.0006127,0,37.19,2732.3493,,
+38,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:29:08.591144,2025-09-03T10:29:21.852211,13.2613417,0.58,39,2865.33,,
+39,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:29:21.936809,2025-09-03T10:29:37.139369,15.2025448,0.61,40.24,2956.4328,,
+40,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:29:37.224856,2025-09-03T10:29:51.051471,13.8261652,0.45,39,2865.33,,
+41,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:29:51.104349,2025-09-03T10:30:06.084418,14.9795565,0.31,38.98,2863.8606,,
+42,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:30:06.128820,2025-09-03T10:30:19.268841,13.1397733,0.47,39.01,2866.0647,,
+43,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:30:19.305291,2025-09-03T10:30:33.074116,13.7686123,0.45,39.01,2866.0647,,
+44,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:30:33.183787,2025-09-03T10:30:47.156552,13.9725628,0.78,38.98,2863.8606,,
+45,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:30:47.190764,2025-09-03T10:30:47.191764,0.0007485,14.2,37.39,2747.0433,,
+46,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:30:47.300633,2025-09-03T10:30:47.301635,0.0005085,0,37.39,2747.0433,,
+47,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:30:47.410662,2025-09-03T10:30:47.411658,0.0008514,0,37.39,2747.0433,,
+48,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:30:47.518788,2025-09-03T10:30:47.519808,0.0008328,0,37.39,2747.0433,,
+49,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:30:47.628663,2025-09-03T10:30:47.629666,0.0009241,0,37.39,2747.0433,,
+50,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:30:47.736386,2025-09-03T10:30:47.737417,0.0009235,0,37.39,2747.0433,,
+51,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:30:47.845745,2025-09-03T10:31:01.677612,13.8319646,0.34,39.01,2866.0647,,
+52,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:31:01.746502,2025-09-03T10:31:16.038124,14.2919972,1.27,40.21,2954.2287,,
+53,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:31:16.064742,2025-09-03T10:31:29.126290,13.0612373,0.59,38.98,2863.8606,,
+54,test_face1.jpg,FALSE,,,,,2025-09-03T10:31:29.220629,2025-09-03T10:31:29.252933,0.0331467,28.4,37.27,2738.2269,,
+55,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:31:29.332487,2025-09-03T10:31:42.209098,12.876736,0.12,38.98,2863.8606,,
+56,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:31:42.248243,2025-09-03T10:31:42.248243,0.0006485,0,37.28,2738.9616,,
+57,test_face.jpg,TRUE,,,,,2025-09-03T10:31:42.357504,2025-09-03T10:31:42.409711,0.0521646,43,37.28,2738.9616,,
+58,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:31:42.465567,2025-09-03T10:31:42.466587,0.0009056,0,37.28,2738.9616,,
+59,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:31:42.573976,2025-09-03T10:31:55.820840,13.2472831,1.17,38.98,2863.8606,,
+60,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:31:55.867389,2025-09-03T10:32:08.781192,12.9144863,0.72,38.98,2863.8606,,
+61,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:32:08.863880,2025-09-03T10:32:21.854629,12.9920674,0.96,38.98,2863.8606,,
+62,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:32:21.883211,2025-09-03T10:32:35.323650,13.4408346,0.23,38.98,2863.8606,,
+63,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:32:35.367734,2025-09-03T10:32:35.368743,0.0009932,0,37.28,2738.9616,,
+64,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:32:35.478149,2025-09-03T10:32:49.607729,14.1292547,0.88,38.86,2855.0442,,
+65,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:32:49.675148,2025-09-03T10:33:03.652251,13.976701,0.56,38.86,2855.0442,,
+66,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:33:03.684938,2025-09-03T10:33:17.982420,14.2976884,0.44,38.93,2860.1871,,
+67,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:33:18.041472,2025-09-03T10:33:32.682156,14.6404316,0.32,38.93,2860.1871,,
+68,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:33:32.775679,2025-09-03T10:33:32.776186,0.0009538,0,37.34,2743.3698,,
+69,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:33:32.886018,2025-09-03T10:33:47.096171,14.2096367,0.22,38.95,2861.6565,,
+70,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:33:47.136813,2025-09-03T10:34:01.675656,14.539169,0.53,38.95,2861.6565,,
+71,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:34:01.677668,2025-09-03T10:34:16.345870,14.667784,0.21,38.95,2861.6565,,
+72,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:34:16.367981,2025-09-03T10:34:31.852783,15.4847906,0.8,38.98,2863.8606,,
+73,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:34:31.956734,2025-09-03T10:34:46.692631,14.7362636,0.32,38.44,2824.1868,,
+74,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:34:46.728371,2025-09-03T10:35:04.478894,17.7507225,0.49,39.64,2912.3508,,
+75,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:35:04.523799,2025-09-03T10:35:19.743981,15.2208525,0.41,38.44,2824.1868,,
+76,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:35:19.769951,2025-09-03T10:35:19.770459,0.0006698,0,36.89,2710.3083,,
+77,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:35:19.878769,2025-09-03T10:35:34.623881,14.7457309,0.63,38.44,2824.1868,,
+78,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:35:34.674767,2025-09-03T10:35:49.691839,15.0173721,0.63,38.45,2824.9215,,
+79,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:35:49.694621,2025-09-03T10:36:04.532198,14.837535,0.42,38.45,2824.9215,,
+80,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:36:04.558179,2025-09-03T10:36:04.558179,0.0006915,0,36.84,2706.6348,,
+81,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:36:04.668934,2025-09-03T10:36:04.668934,0.0005707,0,36.84,2706.6348,,
+82,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:36:04.779791,2025-09-03T10:36:20.786691,16.0070018,0.49,39.71,2917.4937,,
+83,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:36:20.866125,2025-09-03T10:36:36.612606,15.7468683,0.39,39.71,2917.4937,,
+84,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:36:36.664070,2025-09-03T10:36:52.480666,15.8167856,0.3,39.71,2917.4937,,
+85,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:36:52.503121,2025-09-03T10:37:08.518139,16.0155673,0.39,39.71,2917.4937,,
+86,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:37:08.567720,2025-09-03T10:37:24.415894,15.8486544,0.29,39.71,2917.4937,,
+87,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:37:24.435027,2025-09-03T10:37:40.962520,16.5274149,0.38,38.48,2827.1256,,
+88,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:37:41.025107,2025-09-03T10:37:41.025107,0.0009423,0,36.96,2715.4512,,
+89,test_face.jpg,TRUE,,,,,2025-09-03T10:37:41.132107,2025-09-03T10:37:41.187349,0.0553448,43,36.96,2715.4512,,
+90,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:37:41.243385,2025-09-03T10:37:41.243385,0.0005251,0,36.96,2715.4512,,
+91,test_face.jpg,TRUE,,,,,2025-09-03T10:37:41.351758,2025-09-03T10:37:41.427596,0.0762246,71,36.96,2715.4512,,
+92,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:37:41.460140,2025-09-03T10:37:41.461649,0.0006747,0,36.96,2715.4512,,
+93,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:37:41.567428,2025-09-03T10:37:41.568824,0.0005045,0,36.96,2715.4512,,
+94,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:37:41.675249,2025-09-03T10:38:02.187674,20.5124401,0.45,38.56,2833.0032,,
+95,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:38:02.283389,2025-09-03T10:38:25.869453,23.5853283,0.4,38.56,2833.0032,,
+96,test_face.jpg,TRUE,,,,,2025-09-03T10:38:25.977766,2025-09-03T10:38:26.055875,0.0775364,83.1,36.98,2716.9206,,
+97,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:38:26.088859,2025-09-03T10:38:26.088859,0.0007926,0,36.98,2716.9206,,
+98,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:38:26.194957,2025-09-03T10:38:47.373749,21.1796109,0.5,38.57,2833.7379,,
+99,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:38:47.450481,2025-09-03T10:38:47.451520,0.0007039,0,36.98,2716.9206,,
+100,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:38:47.558294,2025-09-03T10:39:00.220830,12.6621999,0.9,38.53,2830.7991,,
+101,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:39:00.314743,2025-09-03T10:39:14.223985,13.9092269,0.78,39.73,2918.9631,,
+102,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:39:14.287628,2025-09-03T10:39:14.287628,0.0007415,0,36.86,2708.1042,,
+103,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:39:14.398308,2025-09-03T10:39:14.398308,0.0007194,0,36.86,2708.1042,,
+104,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:39:14.507097,2025-09-03T10:39:27.031027,12.5233593,0.62,38.47,2826.3909,,
+105,test_face1.jpg,FALSE,,,,,2025-09-03T10:39:27.123337,2025-09-03T10:39:27.152127,0.0287713,28.7,36.86,2708.1042,,
+106,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:39:27.232109,2025-09-03T10:39:40.022662,12.790774,0.36,38.47,2826.3909,,
+107,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:39:40.117215,2025-09-03T10:39:52.920671,12.8036033,0.37,38.47,2826.3909,,
+108,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:39:52.924683,2025-09-03T10:40:06.128567,13.203612,0.47,38.47,2826.3909,,
+109,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:40:06.161184,2025-09-03T10:40:06.161184,0.0007331,0,36.86,2708.1042,,
+110,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:40:06.270236,2025-09-03T10:40:21.720766,15.4500584,0.3,38.45,2824.9215,,
+111,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:40:21.787683,2025-09-03T10:40:34.604535,12.8170065,0.71,38.47,2826.3909,,
+112,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:40:34.643030,2025-09-03T10:40:47.440370,12.7964506,0.96,38.47,2826.3909,,
+113,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:40:47.537333,2025-09-03T10:41:02.437235,14.9005866,0.63,38.45,2824.9215,,
+114,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:41:02.462684,2025-09-03T10:41:17.472933,15.0115081,0.88,38.45,2824.9215,,
+115,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:41:17.500962,2025-09-03T10:41:30.252853,12.752404,0.61,38.48,2827.1256,,
+116,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:41:30.316069,2025-09-03T10:41:30.316069,0.0006942,0,36.87,2708.8389,,
+117,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:41:30.426892,2025-09-03T10:41:30.426892,0.0007122,0,36.87,2708.8389,,
+118,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:41:30.539560,2025-09-03T10:41:44.437385,13.897633,0.67,39.74,2919.6978,,
+119,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:41:44.542665,2025-09-03T10:41:44.544194,0.0010717,0,36.87,2708.8389,,
+120,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:41:44.652648,2025-09-03T10:41:44.654159,0.0008037,0,36.87,2708.8389,,
+121,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:41:44.762303,2025-09-03T10:42:05.701233,20.9394422,0.31,39.74,2919.6978,,
+122,test_face.jpg,TRUE,,,,,2025-09-03T10:42:05.742229,2025-09-03T10:42:05.819968,0.0771076,57.3,37.31,2741.1657,,
+123,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:42:05.851012,2025-09-03T10:42:26.610970,20.7609593,0.44,38.48,2827.1256,,
+124,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:42:26.663012,2025-09-03T10:42:26.663012,0.0009314,0,36.88,2709.5736,,
+125,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:42:26.778230,2025-09-03T10:42:26.780363,0.0009953,0,36.88,2709.5736,,
+126,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:42:26.885109,2025-09-03T10:42:26.885109,0.0010462,0,36.88,2709.5736,,
+127,test_face.jpg,TRUE,,,,,2025-09-03T10:42:27.001208,2025-09-03T10:42:27.071357,0.0705491,71.7,36.88,2709.5736,,
+128,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:42:27.104288,2025-09-03T10:42:27.104288,0.0010076,0,36.88,2709.5736,,
+129,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:42:27.211337,2025-09-03T10:42:27.211337,0.0008533,0,36.88,2709.5736,,
+130,test_face1.jpg,FALSE,,,,,2025-09-03T10:42:27.321011,2025-09-03T10:42:27.370938,0.049189,37.5,36.88,2709.5736,,
+131,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:42:27.438654,2025-09-03T10:42:47.483932,20.0448677,0.37,38.49,2827.8603,,
+132,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:42:47.550873,2025-09-03T10:42:47.552733,0.0008751,0,36.88,2709.5736,,
+133,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:42:47.664591,2025-09-03T10:42:47.665642,0.0009529,0,36.88,2709.5736,,
+134,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:42:47.766963,2025-09-03T10:42:47.766963,0.0008511,0,36.88,2709.5736,,
+135,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:42:47.872232,2025-09-03T10:43:08.952684,21.0826315,0.44,38.49,2827.8603,,
+136,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:43:08.965607,2025-09-03T10:43:08.965607,0.0008633,0,36.88,2709.5736,,
+137,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:43:09.075216,2025-09-03T10:43:09.077311,0.0008767,0,36.88,2709.5736,,
+138,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:43:09.179244,2025-09-03T10:43:29.349690,20.1696363,0.37,38.49,2827.8603,,
+139,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:43:29.453252,2025-09-03T10:43:51.258613,21.8062672,0.64,38.46,2825.6562,,
+140,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:43:51.300872,2025-09-03T10:44:11.622688,20.320729,0.46,38.49,2827.8603,,
+141,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:44:11.701989,2025-09-03T10:44:11.701989,0.0010742,0,36.88,2709.5736,,
+142,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:44:11.803044,2025-09-03T10:44:31.990883,20.1872415,0.38,38.49,2827.8603,,
+143,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:44:32.080694,2025-09-03T10:44:52.305624,20.227133,0.69,38.49,2827.8603,,
+144,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:44:52.380605,2025-09-03T10:45:14.391171,22.009951,0.63,39.75,2920.4325,,
+145,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:45:14.453797,2025-09-03T10:45:34.196992,19.7422471,0.63,38.49,2827.8603,,
+146,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:45:34.304538,2025-09-03T10:45:34.304538,0.0009295,0,36.88,2709.5736,,
+147,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:45:34.407756,2025-09-03T10:45:56.514489,22.1088586,0.75,38.47,2826.3909,,
+148,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:45:56.528084,2025-09-03T10:46:17.580251,21.0519361,0.4,38.5,2828.595,,
+149,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:46:17.591365,2025-09-03T10:46:38.146998,20.5549741,0.43,38.5,2828.595,,
+150,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:46:38.220479,2025-09-03T10:46:38.222251,0.0009866,14.2,36.89,2710.3083,,
+151,test_face.jpg,TRUE,,,,,2025-09-03T10:46:38.328506,2025-09-03T10:46:38.403196,0.0745892,71.7,36.89,2710.3083,,
+152,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:46:38.436820,2025-09-03T10:47:00.839944,22.4027508,0.41,38.5,2828.595,,
+153,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:47:00.870007,2025-09-03T10:47:24.970649,24.1006034,0.45,39.76,2921.1672,,
+154,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:47:24.985674,2025-09-03T10:47:46.930091,21.9475913,0.56,38.5,2828.595,,
+155,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:47:47.003050,2025-09-03T10:47:47.005387,0.001078,0,36.89,2710.3083,,
+156,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:47:47.108223,2025-09-03T10:47:47.110245,0.0010496,0,36.89,2710.3083,,
+157,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:47:47.219923,2025-09-03T10:48:10.780169,23.5593219,0.46,38.48,2827.1256,,
+158,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:48:10.797899,2025-09-03T10:48:34.673210,23.8741795,0.65,38.48,2827.1256,,
+159,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:48:34.754631,2025-09-03T10:48:58.629947,23.8743535,0.65,38.48,2827.1256,,
+160,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:48:58.748154,2025-09-03T10:48:58.765902,0.0167472,0,36.89,2710.3083,,
+161,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:48:58.861731,2025-09-03T10:49:21.259675,22.3967901,0.46,38.5,2828.595,,
+162,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:49:21.275524,2025-09-03T10:49:21.275524,0.0009259,0,36.89,2710.3083,,
+163,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:49:21.376969,2025-09-03T10:49:44.547270,23.169561,0.75,38.5,2828.595,,
+164,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:49:44.599597,2025-09-03T10:49:44.601712,0.0012707,0,36.89,2710.3083,,
+165,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:49:44.706854,2025-09-03T10:49:44.706854,0.0008831,0,36.89,2710.3083,,
+166,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:49:44.809877,2025-09-03T10:49:44.809877,0.0009137,0,36.89,2710.3083,,
+167,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:49:44.920508,2025-09-03T10:50:06.877742,21.9557749,0.7,38.5,2828.595,,
+168,test_face.jpg,TRUE,,,,,2025-09-03T10:50:06.894523,2025-09-03T10:50:06.984683,0.0890337,56.8,37.33,2742.6351,,
+169,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:50:07.002172,2025-09-03T10:50:31.029221,24.026819,0.71,39.77,2921.9019,,
+170,test_face.jpg,TRUE,,,,,2025-09-03T10:50:31.127312,2025-09-03T10:50:31.215603,0.0875736,86,37.33,2742.6351,,
+171,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:50:31.232114,2025-09-03T10:50:53.614746,22.3825527,0.59,38.5,2828.595,,
+172,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:50:53.700088,2025-09-03T10:51:17.509302,23.808786,0.52,38.48,2827.1256,,
+173,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:51:17.529389,2025-09-03T10:51:39.706612,22.1764145,0.35,38.51,2829.3297,,
+174,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:51:39.775188,2025-09-03T10:51:39.777198,0.0010168,0,36.9,2711.043,,
+175,test_face1.jpg,FALSE,,,,,2025-09-03T10:51:39.884444,2025-09-03T10:51:39.934324,0.0518359,49.9,36.9,2711.043,,
+176,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:51:39.989037,2025-09-03T10:51:39.989037,0.0013054,0,36.96,2715.4512,,
+177,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:51:40.099260,2025-09-03T10:51:40.099260,0.0009001,0,36.96,2715.4512,,
+178,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:51:40.200555,2025-09-03T10:52:02.363109,22.1612957,0.28,38.53,2830.7991,,
+179,test_face.jpg,TRUE,,,,,2025-09-03T10:52:02.369208,2025-09-03T10:52:02.453301,0.0842933,71.7,37.41,2748.5127,,
+180,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:52:02.472024,2025-09-03T10:52:26.315532,23.8423131,0.44,39.75,2920.4325,,
+181,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:52:26.323984,2025-09-03T10:52:26.326000,0.0008597,0,36.96,2715.4512,,
+182,test_face1.jpg,FALSE,,,,,2025-09-03T10:52:26.431011,2025-09-03T10:52:26.489270,0.0586992,42.6,36.96,2715.4512,,
+183,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:52:26.549332,2025-09-03T10:52:26.549332,0.001111,0,36.96,2715.4512,,
+184,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:52:26.658997,2025-09-03T10:52:49.118950,22.4598854,0.55,38.54,2831.5338,,
+185,test_face.jpg,TRUE,,,,,2025-09-03T10:52:49.120828,2025-09-03T10:52:49.209098,0.08838,84,37.41,2748.5127,,
+186,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:52:49.227597,2025-09-03T10:53:11.243161,22.0151413,0.28,38.54,2831.5338,,
+187,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:53:11.318978,2025-09-03T10:53:11.318978,0.0008092,0,36.96,2715.4512,,
+188,test_face1.jpg,FALSE,,,,,2025-09-03T10:53:11.425455,2025-09-03T10:53:11.483733,0.0570498,43,36.96,2715.4512,,
+189,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:53:11.528776,2025-09-03T10:53:35.400584,23.8711306,0.39,39.75,2920.4325,,
+190,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:53:35.506826,2025-09-03T10:53:35.508839,0.000909,0,36.97,2716.1859,,
+191,test_face1.jpg,FALSE,,,,,2025-09-03T10:53:35.618743,2025-09-03T10:53:35.673960,0.0558276,50.4,36.97,2716.1859,,
+192,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:53:35.722187,2025-09-03T10:53:57.934172,22.2108992,0.49,38.54,2831.5338,,
+193,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:53:57.943839,2025-09-03T10:53:57.945930,0.000826,0,36.97,2716.1859,,
+194,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:53:58.060651,2025-09-03T10:54:19.745620,21.6847472,0.54,38.54,2831.5338,,
+195,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:54:19.799196,2025-09-03T10:54:41.983412,22.1842456,0.83,38.54,2831.5338,,
+196,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:54:42.072810,2025-09-03T10:55:04.093721,22.0208319,0.35,38.54,2831.5338,,
+197,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:55:04.138639,2025-09-03T10:55:04.140407,0.0007971,0,36.97,2716.1859,,
+198,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:55:04.245554,2025-09-03T10:55:26.360417,22.1144348,0.49,38.54,2831.5338,,
+199,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:55:26.446211,2025-09-03T10:55:48.230311,21.7825793,0.46,38.54,2831.5338,,
+200,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:55:48.306695,2025-09-03T10:55:48.308209,0.0010315,0,36.98,2716.9206,,
+201,test_face.jpg,TRUE,,,,,2025-09-03T10:55:48.422457,2025-09-03T10:55:48.510466,0.0868337,71.7,36.98,2716.9206,,
+202,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:55:48.525215,2025-09-03T10:55:48.525215,0.0009189,0,36.98,2716.9206,,
+203,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:55:48.634681,2025-09-03T10:56:12.458029,23.8239629,0.63,38.57,2833.7379,,
+204,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:56:12.562306,2025-09-03T10:56:35.083279,22.5230263,0.41,38.55,2832.2685,,
+205,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:56:35.140214,2025-09-03T10:56:57.897997,22.7579035,0.34,38.55,2832.2685,,
+206,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:56:57.947973,2025-09-03T10:57:21.892598,23.9434272,0.51,38.57,2833.7379,,
+207,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:57:21.954832,2025-09-03T10:57:21.954832,0.0009161,0,36.98,2716.9206,,
+208,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:57:22.060994,2025-09-03T10:57:22.063516,0.0009528,0,36.98,2716.9206,,
+209,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:57:22.174674,2025-09-03T10:57:45.950371,23.7758941,0.39,38.57,2833.7379,,
+210,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:57:45.974444,2025-09-03T10:57:45.974444,0.0008378,0,36.98,2716.9206,,
+211,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:57:46.089622,2025-09-03T10:57:46.089622,0.0009605,0,36.98,2716.9206,,
+212,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:57:46.205923,2025-09-03T10:57:46.205923,0.0008196,14.3,36.98,2716.9206,,
+213,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:57:46.317912,2025-09-03T10:58:10.065619,23.7466252,0.58,38.57,2833.7379,,
+214,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:58:10.122738,2025-09-03T10:58:33.942389,23.8218298,0.58,38.57,2833.7379,,
+215,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:58:34.012707,2025-09-03T10:58:34.012707,0.0009138,0,36.98,2716.9206,,
+216,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:58:34.128095,2025-09-03T10:58:58.017831,23.8901879,0.39,38.57,2833.7379,,
+217,test_face1.jpg,FALSE,,,,,2025-09-03T10:58:58.127653,2025-09-03T10:58:58.177865,0.0534076,43,36.98,2716.9206,,
+218,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:58:58.235015,2025-09-03T10:58:58.237681,0.0008527,0,36.98,2716.9206,,
+219,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:58:58.353132,2025-09-03T10:58:58.353132,0.0014399,0,36.98,2716.9206,,
+220,test_face.jpg,TRUE,ok,,None,,2025-09-03T10:58:58.469757,2025-09-03T10:59:22.402018,23.9318207,0.62,39.77,2921.9019,,
+221,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:59:22.475530,2025-09-03T10:59:44.583467,22.1065154,0.45,38.55,2832.2685,,
+222,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T10:59:44.614741,2025-09-03T10:59:44.614741,0.0008494,0,36.98,2716.9206,,
+223,test_face1.jpg,FALSE,fail,,None,,2025-09-03T10:59:44.719964,2025-09-03T11:00:06.547598,21.8283835,0.4,38.56,2833.0032,,
+224,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:00:06.560115,2025-09-03T11:00:06.561758,0.0010098,0,36.99,2717.6553,,
+225,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:00:06.665604,2025-09-03T11:00:30.893072,24.2298944,0.57,39.77,2921.9019,,
+226,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:00:30.988636,2025-09-03T11:00:53.557278,22.5679941,0.39,38.56,2833.0032,,
+227,test_face1.jpg,FALSE,,,,[WinError 10054] An existing connection was forcibly closed by the remote host,2025-09-03T11:00:53.605945,2025-09-03T11:00:53.667109,0.0611965,57.3,37.01,2719.1247,,
+228,test_face.jpg,TRUE,,,,,2025-09-03T11:00:53.715671,2025-09-03T11:00:53.797363,0.0813407,71,37.45,2751.4515,,
+229,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:00:53.825204,2025-09-03T11:01:15.149204,21.3238864,0.29,38.58,2834.4726,,
+230,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:01:15.156996,2025-09-03T11:01:39.156883,24.0017858,0.68,38.61,2836.6767,,
+231,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:01:39.247099,2025-09-03T11:02:03.272015,24.0242787,0.39,38.61,2836.6767,,
+232,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:02:03.287178,2025-09-03T11:02:25.331002,22.0429854,0.42,38.59,2835.2073,,
+233,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:02:25.419400,2025-09-03T11:02:25.419400,0.0011486,0,37.02,2719.8594,,
+234,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:02:25.534457,2025-09-03T11:02:49.341442,23.8059302,0.45,39.8,2924.106,,
+235,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:02:49.438938,2025-09-03T11:02:49.439593,0.0006084,0,37.02,2719.8594,,
+236,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:02:49.548174,2025-09-03T11:02:49.549201,0.000898,0,37.02,2719.8594,,
+237,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:02:49.656636,2025-09-03T11:03:13.766899,24.116418,0.38,39.8,2924.106,,
+238,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:03:13.873277,2025-09-03T11:03:37.706692,23.8336141,0.72,39.8,2924.106,,
+239,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:03:37.786712,2025-09-03T11:04:01.871219,24.0838278,0.51,39.8,2924.106,,
+240,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:04:01.884533,2025-09-03T11:04:25.764274,23.8792674,0.5,39.8,2924.106,,
+241,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:04:25.776251,2025-09-03T11:04:47.526276,21.7495339,0.61,38.59,2835.2073,,
+242,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:04:47.575561,2025-09-03T11:05:09.499894,21.9242315,0.35,38.59,2835.2073,,
+243,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:05:09.508531,2025-09-03T11:05:09.509927,0.0009051,0,37.02,2719.8594,,
+244,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:05:09.617318,2025-09-03T11:05:31.448383,21.8324175,0.49,38.59,2835.2073,,
+245,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:05:31.510331,2025-09-03T11:05:53.739585,22.2290705,0.45,38.59,2835.2073,,
+246,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:05:53.787314,2025-09-03T11:06:17.519792,23.7323787,0.59,39.8,2924.106,,
+247,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:06:17.566034,2025-09-03T11:06:41.151662,23.5870034,0.71,39.8,2924.106,,
+248,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:06:41.214414,2025-09-03T11:07:04.839929,23.6276758,0.44,39.81,2924.8407,,
+249,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:07:04.866052,2025-09-03T11:07:04.866052,0.0009038,0,37.03,2720.5941,,
+250,test_face1.jpg,FALSE,,,,,2025-09-03T11:07:04.975118,2025-09-03T11:07:05.026112,0.0549578,37.5,37.03,2720.5941,,
+251,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:07:05.096144,2025-09-03T11:07:29.048169,23.9528487,0.65,38.62,2837.4114,,
+252,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:07:29.112001,2025-09-03T11:07:29.112001,0.0009916,14.3,37.03,2720.5941,,
+253,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:07:29.219877,2025-09-03T11:07:29.221385,0.0008457,0,37.03,2720.5941,,
+254,test_face1.jpg,FALSE,,,,,2025-09-03T11:07:29.327998,2025-09-03T11:07:29.380823,0.0554843,43,37.03,2720.5941,,
+255,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:07:29.435909,2025-09-03T11:07:29.435909,0.00079,0,37.03,2720.5941,,
+256,test_face1.jpg,FALSE,,,,,2025-09-03T11:07:29.538958,2025-09-03T11:07:29.588964,0.0544584,43,37.03,2720.5941,,
+257,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:07:29.644218,2025-09-03T11:07:53.515793,23.8711068,0.57,38.62,2837.4114,,
+258,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:07:53.615826,2025-09-03T11:07:53.615826,0.0010547,0,37.03,2720.5941,,
+259,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:07:53.719679,2025-09-03T11:08:15.487556,21.7675074,0.42,38.6,2835.942,,
+260,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:08:15.537528,2025-09-03T11:08:15.537528,0.0009143,0,37.03,2720.5941,,
+261,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:08:15.645877,2025-09-03T11:08:15.647505,0.0009998,0,37.03,2720.5941,,
+262,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:08:15.753797,2025-09-03T11:08:15.754852,0.0008646,0,37.03,2720.5941,,
+263,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:08:15.862854,2025-09-03T11:08:15.862854,0.0012285,0,37.03,2720.5941,,
+264,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:08:15.971910,2025-09-03T11:08:38.280514,22.3105642,0.59,38.6,2835.942,,
+265,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:08:38.315507,2025-09-03T11:09:01.961002,23.6485255,0.58,38.62,2837.4114,,
+266,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:09:02.047295,2025-09-03T11:09:24.109636,22.0620877,0.63,38.6,2835.942,,
+267,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:09:24.195505,2025-09-03T11:09:46.430576,22.2377481,0.35,38.6,2835.942,,
+268,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:09:46.488005,2025-09-03T11:09:46.488005,0.0008732,0,37.03,2720.5941,,
+269,test_face.jpg,TRUE,,,,,2025-09-03T11:09:46.590760,2025-09-03T11:09:46.671796,0.0834723,71,37.03,2720.5941,,
+270,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:09:46.697169,2025-09-03T11:09:46.697169,0.000915,0,37.03,2720.5941,,
+271,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:09:46.800753,2025-09-03T11:09:46.800753,0.0011814,0,37.03,2720.5941,,
+272,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:09:46.915444,2025-09-03T11:09:46.915444,0.0008769,0,37.03,2720.5941,,
+273,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:09:47.025318,2025-09-03T11:10:09.116778,22.0910237,0.52,38.6,2835.942,,
+274,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:10:09.116778,2025-09-03T11:10:09.116778,0.0007098,0,37.03,2720.5941,,
+275,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:10:09.223385,2025-09-03T11:10:09.223385,0.0010015,0,37.04,2721.3288,,
+276,test_face1.jpg,FALSE,,,,,2025-09-03T11:10:09.325500,2025-09-03T11:10:09.375504,0.0491983,43,37.04,2721.3288,,
+277,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:10:09.437624,2025-09-03T11:10:33.337090,23.9005754,0.51,38.63,2838.1461,,
+278,test_face1.jpg,FALSE,,,,,2025-09-03T11:10:33.386272,2025-09-03T11:10:33.444599,0.0581221,28.4,37.04,2721.3288,,
+279,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:10:33.495172,2025-09-03T11:10:33.495172,0.0010776,0,37.04,2721.3288,,
+280,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:10:33.607004,2025-09-03T11:10:55.480828,21.8734676,0.42,38.61,2836.6767,,
+281,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:10:55.548659,2025-09-03T11:11:17.654902,22.1085526,0.56,38.61,2836.6767,,
+282,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:11:17.661727,2025-09-03T11:11:17.661727,0.0008233,0,37.04,2721.3288,,
+283,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:11:17.768603,2025-09-03T11:11:17.770616,0.0008424,14.2,37.04,2721.3288,,
+284,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:11:17.875179,2025-09-03T11:11:17.875179,0.0008799,0,37.04,2721.3288,,
+285,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:11:17.990180,2025-09-03T11:11:17.990180,0.0009371,0,37.05,2722.0635,,
+286,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:11:18.100032,2025-09-03T11:11:40.275006,22.1743672,0.21,38.62,2837.4114,,
+287,test_face1.jpg,FALSE,,,,,2025-09-03T11:11:40.326800,2025-09-03T11:11:40.387536,0.0589786,57.3,37.11,2726.4717,,
+288,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:11:40.436613,2025-09-03T11:12:03.184809,22.7468552,0.58,38.62,2837.4114,,
+289,test_face1.jpg,FALSE,,,,,2025-09-03T11:12:03.212283,2025-09-03T11:12:03.269640,0.0566521,56.8,37.11,2726.4717,,
+290,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:12:03.321898,2025-09-03T11:12:27.371115,24.0493927,0.63,39.81,2924.8407,,
+291,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:12:27.470727,2025-09-03T11:12:51.376816,23.9050541,0.52,39.81,2924.8407,,
+292,test_face.jpg,TRUE,,,,,2025-09-03T11:12:51.408752,2025-09-03T11:12:51.498040,0.0885785,86,37.55,2758.7985,,
+293,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:12:51.522514,2025-09-03T11:13:15.376479,23.8536681,0.47,39.82,2925.5754,,
+294,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:13:15.429996,2025-09-03T11:13:15.429996,0.0008944,0,37.11,2726.4717,,
+295,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:13:15.544878,2025-09-03T11:13:15.544878,0.0009476,0,37.11,2726.4717,,
+296,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:13:15.652770,2025-09-03T11:13:15.654869,0.0014436,0,37.11,2726.4717,,
+297,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:13:15.760581,2025-09-03T11:13:37.813356,22.0526027,0.67,38.62,2837.4114,,
+298,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:13:37.819833,2025-09-03T11:13:37.819833,0.0009337,0,37.11,2726.4717,,
+299,test_face.jpg,TRUE,,,,,2025-09-03T11:13:37.924480,2025-09-03T11:13:38.007526,0.0840757,86,37.56,2759.5332,,
+300,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:13:38.032723,2025-09-03T11:14:00.137323,22.1038129,0.27,38.63,2838.1461,,
+301,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:14:00.174586,2025-09-03T11:14:24.124539,23.9507416,0.53,39.82,2925.5754,,
+302,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:14:24.168207,2025-09-03T11:14:24.168207,0.0009592,0,37.12,2727.2064,,
+303,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:14:24.269192,2025-09-03T11:14:46.361883,22.0923797,0.35,38.63,2838.1461,,
+304,test_face.jpg,TRUE,,,,,2025-09-03T11:14:46.382590,2025-09-03T11:14:46.456998,0.0793766,57.3,37.56,2759.5332,,
+305,test_face1.jpg,FALSE,,,,,2025-09-03T11:14:46.489230,2025-09-03T11:14:46.541439,0.0504162,37.5,37.12,2727.2064,,
+306,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:14:46.606535,2025-09-03T11:15:08.826082,22.2180126,0.54,38.63,2838.1461,,
+307,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:15:08.924479,2025-09-03T11:15:08.926346,0.0008496,14.3,37.12,2727.2064,,
+308,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:15:09.030214,2025-09-03T11:15:09.030214,0.0008247,0,37.12,2727.2064,,
+309,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:15:09.140109,2025-09-03T11:15:31.234194,22.0998695,0.49,38.64,2838.8808,,
+310,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:15:31.249985,2025-09-03T11:15:55.472048,24.2210054,0.38,39.83,2926.3101,,
+311,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:15:55.494226,2025-09-03T11:16:18.890717,23.3978177,0.55,39.83,2926.3101,,
+312,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:16:18.890717,2025-09-03T11:16:42.533739,23.6466952,0.39,39.83,2926.3101,,
+313,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:16:42.609095,2025-09-03T11:17:06.257143,23.6482513,0.59,39.83,2926.3101,,
+314,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:17:06.305892,2025-09-03T11:17:29.939790,23.6361881,0.64,39.83,2926.3101,,
+315,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:17:29.970634,2025-09-03T11:17:51.935826,21.9646494,0.35,38.64,2838.8808,,
+316,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:17:52.018545,2025-09-03T11:18:16.055625,24.037236,0.51,39.83,2926.3101,,
+317,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:18:16.066928,2025-09-03T11:18:40.603937,24.5381074,0.31,39.83,2926.3101,,
+318,test_face.jpg,TRUE,,,,,2025-09-03T11:18:40.609784,2025-09-03T11:18:40.698800,0.0876353,86,37.57,2760.2679,,
+319,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:18:40.719736,2025-09-03T11:18:40.721233,0.0011596,0,37.12,2727.2064,,
+320,test_face.jpg,TRUE,,,,,2025-09-03T11:18:40.824598,2025-09-03T11:18:40.903780,0.0795566,71.7,37.57,2760.2679,,
+321,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:18:40.941115,2025-09-03T11:19:02.330536,21.3905114,0.55,38.64,2838.8808,,
+322,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:19:02.401594,2025-09-03T11:19:02.403607,0.0009531,0,37.12,2727.2064,,
+323,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:19:02.505488,2025-09-03T11:19:24.583385,22.0776001,0.28,38.64,2838.8808,,
+324,test_face1.jpg,FALSE,,,,,2025-09-03T11:19:24.682171,2025-09-03T11:19:24.731419,0.0505899,42.6,37.12,2727.2064,,
+325,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:19:24.795062,2025-09-03T11:19:46.787245,21.9942517,0.48,38.64,2838.8808,,
+326,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:19:46.819884,2025-09-03T11:20:09.040646,22.2196121,0.35,38.64,2838.8808,,
+327,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:20:09.053320,2025-09-03T11:20:32.823329,23.7697533,0.58,39.84,2927.0448,,
+328,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:20:32.901089,2025-09-03T11:20:55.255076,22.3530446,0.62,38.64,2838.8808,,
+329,test_face.jpg,TRUE,,,,,2025-09-03T11:20:55.341202,2025-09-03T11:20:55.421473,0.0799759,83.1,37.57,2760.2679,,
+330,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:20:55.443090,2025-09-03T11:21:19.436970,23.9925931,0.77,39.84,2927.0448,,
+331,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:21:19.449533,2025-09-03T11:21:41.402887,21.958353,0.46,38.65,2839.6155,,
+332,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:21:41.451089,2025-09-03T11:22:05.016501,23.5661297,0.46,39.84,2927.0448,,
+333,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:22:05.041153,2025-09-03T11:22:29.102450,24.0626203,0.89,39.84,2927.0448,,
+334,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:22:29.116908,2025-09-03T11:22:51.182697,22.0641013,0.42,38.65,2839.6155,,
+335,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:22:51.262541,2025-09-03T11:23:14.820135,23.5581739,0.43,39.84,2927.0448,,
+336,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:23:14.856618,2025-09-03T11:23:38.619724,23.7637886,0.77,39.84,2927.0448,,
+337,test_face.jpg,TRUE,,,,,2025-09-03T11:23:38.722391,2025-09-03T11:23:38.802612,0.085014,71,37.58,2761.0026,,
+338,test_face1.jpg,FALSE,,,,,2025-09-03T11:23:38.827151,2025-09-03T11:23:38.876587,0.0518024,43,37.14,2728.6758,,
+339,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:23:38.934063,2025-09-03T11:24:02.699227,23.7671862,0.58,39.84,2927.0448,,
+340,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:24:02.748927,2025-09-03T11:24:02.750935,0.0008862,0,37.14,2728.6758,,
+341,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:24:02.858045,2025-09-03T11:24:24.932229,22.0754337,0.46,38.65,2839.6155,,
+342,test_face1.jpg,FALSE,,,,,2025-09-03T11:24:24.988127,2025-09-03T11:24:25.046912,0.0595272,57.3,37.14,2728.6758,,
+343,test_face1.jpg,FALSE,,,,,2025-09-03T11:24:25.095446,2025-09-03T11:24:25.152396,0.055732,56.8,37.14,2728.6758,,
+344,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:24:25.210849,2025-09-03T11:24:49.076916,23.865652,0.58,39.84,2927.0448,,
+345,test_face.jpg,TRUE,,,,,2025-09-03T11:24:49.124967,2025-09-03T11:24:49.216753,0.0911158,100.8,37.58,2761.0026,,
+346,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:24:49.226836,2025-09-03T11:25:11.311419,22.0835397,0.49,38.65,2839.6155,,
+347,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:25:11.330607,2025-09-03T11:25:34.794219,23.462291,0.72,39.84,2927.0448,,
+348,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:25:34.801891,2025-09-03T11:25:59.049034,24.2472947,0.64,39.84,2927.0448,,
+349,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:25:59.088494,2025-09-03T11:26:23.005877,23.9163372,0.62,39.85,2927.7795,,
+350,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:26:23.112289,2025-09-03T11:26:44.476102,21.3683444,0.36,38.66,2840.3502,,
+351,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:26:44.574805,2025-09-03T11:27:06.576808,22.0024407,0.62,38.66,2840.3502,,
+352,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:27:06.638864,2025-09-03T11:27:28.878221,22.2401508,0.64,38.66,2840.3502,,
+353,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:27:28.941423,2025-09-03T11:27:28.941423,0.0009049,0,37.14,2728.6758,,
+354,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:27:29.051563,2025-09-03T11:27:51.180034,22.1278377,0.35,38.66,2840.3502,,
+355,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:27:51.239151,2025-09-03T11:28:14.555224,23.317516,0.53,39.85,2927.7795,,
+356,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:28:14.650160,2025-09-03T11:28:14.650675,0.001063,0,37.14,2728.6758,,
+357,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:28:14.756366,2025-09-03T11:28:37.371349,22.6201939,0.47,38.66,2840.3502,,
+358,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:28:37.438486,2025-09-03T11:28:37.440513,0.0009932,0,37.14,2728.6758,,
+359,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:28:37.546467,2025-09-03T11:29:01.246258,23.6999203,0.71,39.85,2927.7795,,
+360,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:29:01.271307,2025-09-03T11:29:01.271307,0.0009792,0,37.14,2728.6758,,
+361,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:29:01.381545,2025-09-03T11:29:01.382553,0.0008118,0,37.14,2728.6758,,
+362,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:29:01.499511,2025-09-03T11:29:25.538124,24.038684,0.51,39.85,2927.7795,,
+363,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:29:25.595096,2025-09-03T11:29:25.597168,0.0009216,0,37.14,2728.6758,,
+364,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:29:25.702982,2025-09-03T11:29:47.819524,22.1156247,0.41,38.66,2840.3502,,
+365,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:29:47.928098,2025-09-03T11:29:47.928098,0.0008052,0,37.14,2728.6758,,
+366,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:29:48.031428,2025-09-03T11:30:12.064900,24.0341575,0.57,39.86,2928.5142,,
+367,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:30:12.111151,2025-09-03T11:30:12.111151,0.0009605,0,37.15,2729.4105,,
+368,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:30:12.221635,2025-09-03T11:30:35.979002,23.7568751,0.52,39.86,2928.5142,,
+369,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:30:36.055868,2025-09-03T11:30:36.055868,0.0009149,0,37.15,2729.4105,,
+370,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:30:36.169006,2025-09-03T11:30:59.441127,23.2744599,0.71,39.86,2928.5142,,
+371,test_face.jpg,TRUE,,,,,2025-09-03T11:30:59.540702,2025-09-03T11:30:59.623279,0.0820372,71.7,37.6,2762.472,,
+372,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:30:59.655976,2025-09-03T11:30:59.655976,0.0010127,0,37.15,2729.4105,,
+373,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:30:59.763832,2025-09-03T11:30:59.763832,0.0008824,0,37.15,2729.4105,,
+374,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:30:59.865920,2025-09-03T11:31:23.222170,23.3544639,0.53,39.86,2928.5142,,
+375,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:31:23.291729,2025-09-03T11:31:45.315092,22.0230447,0.42,38.67,2841.0849,,
+376,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:31:45.388758,2025-09-03T11:31:45.390788,0.0008841,0,37.15,2729.4105,,
+377,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:31:45.498448,2025-09-03T11:32:07.622859,22.1242003,0.56,38.67,2841.0849,,
+378,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:32:07.721036,2025-09-03T11:32:07.721036,0.0009645,14.2,37.16,2730.1452,,
+379,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:32:07.828485,2025-09-03T11:32:31.600801,23.7720804,0.39,39.86,2928.5142,,
+380,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:32:31.646285,2025-09-03T11:32:31.646285,0.0009832,0,37.16,2730.1452,,
+381,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:32:31.751147,2025-09-03T11:32:31.752658,0.0009212,0,37.16,2730.1452,,
+382,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:32:31.860464,2025-09-03T11:32:31.860464,0.0011122,14.3,37.16,2730.1452,,
+383,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:32:31.972010,2025-09-03T11:32:55.726313,23.7542182,0.52,39.87,2929.2489,,
+384,test_face1.jpg,FALSE,,,,,2025-09-03T11:32:55.803938,2025-09-03T11:32:55.860674,0.0594494,57.3,37.16,2730.1452,,
+385,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:32:55.910314,2025-09-03T11:33:17.913516,22.0036692,0.28,38.68,2841.8196,,
+386,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:33:17.946336,2025-09-03T11:33:39.870143,21.9299124,0.39,38.68,2841.8196,,
+387,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:33:39.975714,2025-09-03T11:34:03.999252,24.024066,0.4,39.87,2929.2489,,
+388,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:34:04.046217,2025-09-03T11:34:04.046217,0.0010279,0,37.16,2730.1452,,
+389,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:34:04.152690,2025-09-03T11:34:26.302740,22.150028,0.46,38.68,2841.8196,,
+390,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:34:26.370048,2025-09-03T11:34:26.372227,0.0007506,0,37.16,2730.1452,,
+391,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:34:26.481515,2025-09-03T11:34:50.376388,23.8952034,0.45,39.87,2929.2489,,
+392,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:34:50.416252,2025-09-03T11:35:12.330041,21.9175929,0.61,38.68,2841.8196,,
+393,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:35:12.340140,2025-09-03T11:35:34.327720,21.987888,0.55,38.68,2841.8196,,
+394,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:35:34.435010,2025-09-03T11:35:58.504978,24.0712446,0.69,39.87,2929.2489,,
+395,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:35:58.581910,2025-09-03T11:35:58.583926,0.0009099,0,37.17,2730.8799,,
+396,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:35:58.683547,2025-09-03T11:36:22.910964,24.2262063,0.63,40.31,2961.5757,,
+397,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:36:22.952619,2025-09-03T11:36:22.952619,0.000697,0,37.3,2740.431,,
+398,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:36:23.058073,2025-09-03T11:36:44.445991,21.3882869,0.57,39.54,2905.0038,,
+399,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:36:44.519822,2025-09-03T11:37:08.043855,23.5238215,0.64,40.66,2987.2902,,
+400,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:37:08.095412,2025-09-03T11:37:08.097430,0.0009523,14.2,37.3,2740.431,,
+401,test_face.jpg,TRUE,,,,,2025-09-03T11:37:08.201241,2025-09-03T11:37:08.303670,0.1009629,62.5,37.74,2772.7578,,
+402,test_face.jpg,TRUE,,,,,2025-09-03T11:37:08.337311,2025-09-03T11:37:08.424269,0.0857478,71,37.74,2772.7578,,
+403,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:37:08.446481,2025-09-03T11:37:32.427073,23.9810489,0.76,40.66,2987.2902,,
+404,test_face.jpg,TRUE,,,,,2025-09-03T11:37:32.457746,2025-09-03T11:37:32.547455,0.0901282,71.7,37.74,2772.7578,,
+405,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:37:32.566142,2025-09-03T11:37:32.566142,0.0008997,0,37.3,2740.431,,
+406,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:37:32.674764,2025-09-03T11:37:54.725135,22.0489202,0.35,39.55,2905.7385,,
+407,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:37:54.734099,2025-09-03T11:38:16.696556,21.9636192,0.63,39.55,2905.7385,,
+408,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:38:16.753799,2025-09-03T11:38:16.753799,0.0009496,0,37.3,2740.431,,
+409,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:38:16.860723,2025-09-03T11:38:16.861731,0.0008142,0,37.3,2740.431,,
+410,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:38:16.961655,2025-09-03T11:38:40.739135,23.7809055,0.39,40.66,2987.2902,,
+411,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:38:40.844622,2025-09-03T11:39:03.091089,22.2486992,0.48,39.55,2905.7385,,
+412,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:39:03.187531,2025-09-03T11:39:27.260865,24.0724618,0.57,40.66,2987.2902,,
+413,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:39:27.294410,2025-09-03T11:39:27.294410,0.0010765,0,37.3,2740.431,,
+414,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:39:27.402787,2025-09-03T11:39:27.404813,0.0007769,0,37.3,2740.431,,
+415,test_face1.jpg,FALSE,,,,,2025-09-03T11:39:27.512432,2025-09-03T11:39:27.564348,0.0535928,56.8,37.79,2776.4313,,
+416,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:39:27.621193,2025-09-03T11:39:49.558799,21.9360047,0.32,39.55,2905.7385,,
+417,test_face.jpg,TRUE,,,,,2025-09-03T11:39:49.611432,2025-09-03T11:39:49.689138,0.0802052,71.7,37.75,2773.4925,,
+418,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:39:49.713520,2025-09-03T11:39:49.713520,0.0007854,0,37.3,2740.431,,
+419,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:39:49.820589,2025-09-03T11:39:49.821600,0.0008545,0,37.3,2740.431,,
+420,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:39:49.925231,2025-09-03T11:40:13.621206,23.6945232,0.58,40.66,2987.2902,,
+421,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:40:13.708726,2025-09-03T11:40:36.014276,22.3070674,0.28,39.55,2905.7385,,
+422,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:40:36.039239,2025-09-03T11:40:36.040853,0.0008096,0,37.3,2740.431,,
+423,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:40:36.144102,2025-09-03T11:40:58.104495,21.960088,0.63,39.55,2905.7385,,
+424,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:40:58.185967,2025-09-03T11:41:20.198686,22.0118805,0.62,39.55,2905.7385,,
+425,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:41:20.258878,2025-09-03T11:41:20.258878,0.000986,0,37.3,2740.431,,
+426,test_face1.jpg,FALSE,,,,,2025-09-03T11:41:20.366469,2025-09-03T11:41:20.419001,0.0561685,43,37.3,2740.431,,
+427,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:41:20.473111,2025-09-03T11:41:20.473111,0.0009012,0,37.31,2741.1657,,
+428,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:41:20.588775,2025-09-03T11:41:20.588775,0.0010586,0,37.31,2741.1657,,
+429,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:41:20.700344,2025-09-03T11:41:20.700344,0.0009472,0,37.31,2741.1657,,
+430,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:41:20.801924,2025-09-03T11:41:44.695536,23.8934289,0.64,40.68,2988.7596,,
+431,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:41:44.761312,2025-09-03T11:42:08.862097,24.0998432,0.44,40.68,2988.7596,,
+432,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:42:08.956996,2025-09-03T11:42:08.958507,0.0011049,0,37.32,2741.9004,,
+433,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:42:09.058535,2025-09-03T11:42:31.120542,22.0614185,0.28,39.57,2907.2079,,
+434,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:42:31.220312,2025-09-03T11:42:31.220312,0.0008434,0,37.32,2741.9004,,
+435,test_face.jpg,TRUE,,,,,2025-09-03T11:42:31.328561,2025-09-03T11:42:31.408446,0.0798609,71.7,37.76,2774.2272,,
+436,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:42:31.438808,2025-09-03T11:42:31.440988,0.0009024,0,37.32,2741.9004,,
+437,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:42:31.542382,2025-09-03T11:42:55.452065,23.9112583,0.52,40.68,2988.7596,,
+438,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:42:55.513327,2025-09-03T11:42:55.513327,0.000886,0,37.32,2741.9004,,
+439,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:42:55.621811,2025-09-03T11:43:19.518527,23.8971319,0.69,40.68,2988.7596,,
+440,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:43:19.546481,2025-09-03T11:43:19.548496,0.0008666,0,37.32,2741.9004,,
+441,test_face.jpg,TRUE,,,,,2025-09-03T11:43:19.655568,2025-09-03T11:43:19.743313,0.0870299,71.7,37.77,2774.9619,,
+442,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:43:19.765723,2025-09-03T11:43:43.808227,24.0419937,0.38,40.68,2988.7596,,
+443,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:43:43.821451,2025-09-03T11:44:07.617158,23.7958827,0.59,40.68,2988.7596,,
+444,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:44:07.661750,2025-09-03T11:44:31.520307,23.8596582,0.39,40.68,2988.7596,,
+445,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:44:31.563711,2025-09-03T11:44:31.563711,0.000986,0,37.32,2741.9004,,
+446,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:44:31.668124,2025-09-03T11:44:31.669807,0.0009157,0,37.32,2741.9004,,
+447,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:44:31.769668,2025-09-03T11:44:31.769668,0.0009063,0,37.32,2741.9004,,
+448,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:44:31.884471,2025-09-03T11:44:53.887824,22.005563,0.48,39.57,2907.2079,,
+449,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:44:53.941377,2025-09-03T11:45:15.914603,21.9736482,0.35,39.57,2907.2079,,
+450,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:45:15.997757,2025-09-03T11:45:15.999876,0.0008116,0,37.32,2741.9004,,
+451,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:45:16.101764,2025-09-03T11:45:38.100960,21.9990283,0.63,39.57,2907.2079,,
+452,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:45:38.103324,2025-09-03T11:46:02.353811,24.2515669,0.48,40.68,2988.7596,,
+453,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:46:02.437830,2025-09-03T11:46:02.437830,0.0010086,0,37.33,2742.6351,,
+454,test_face1.jpg,FALSE,,,,,2025-09-03T11:46:02.545911,2025-09-03T11:46:02.599793,0.0523592,43,37.81,2777.9007,,
+455,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:46:02.657881,2025-09-03T11:46:24.771396,22.1175762,0.42,39.58,2907.9426,,
+456,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:46:24.795173,2025-09-03T11:46:24.795173,0.0008017,0,37.33,2742.6351,,
+457,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:46:24.900390,2025-09-03T11:46:46.140491,21.2413555,0.44,39.57,2907.2079,,
+458,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:46:46.165324,2025-09-03T11:47:08.349294,22.1836864,0.42,39.57,2907.2079,,
+459,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:47:08.375703,2025-09-03T11:47:08.377717,0.0008801,0,37.33,2742.6351,,
+460,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:47:08.480626,2025-09-03T11:47:32.092677,23.6163168,0.71,40.69,2989.4943,,
+461,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:47:32.150527,2025-09-03T11:47:32.151543,0.0006408,0,37.33,2742.6351,,
+462,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:47:32.263089,2025-09-03T11:47:54.173500,21.9099545,0.62,39.58,2907.9426,,
+463,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:47:54.287471,2025-09-03T11:48:16.317405,22.0296846,0.43,39.58,2907.9426,,
+464,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:48:16.377577,2025-09-03T11:48:16.379478,0.0008572,14.3,37.33,2742.6351,,
+465,test_face1.jpg,FALSE,,,,,2025-09-03T11:48:16.493863,2025-09-03T11:48:16.547384,0.055401,43,37.33,2742.6351,,
+466,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:48:16.597109,2025-09-03T11:48:40.493771,23.8967539,0.45,40.69,2989.4943,,
+467,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:48:40.549056,2025-09-03T11:49:04.431654,23.8857692,0.64,40.7,2990.229,,
+468,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:49:04.495116,2025-09-03T11:49:26.261356,21.7677024,0.5,39.58,2907.9426,,
+469,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:49:26.342135,2025-09-03T11:49:26.344151,0.0008376,0,37.34,2743.3698,,
+470,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:49:26.450231,2025-09-03T11:49:48.657168,22.2074146,0.28,39.58,2907.9426,,
+471,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:49:48.757578,2025-09-03T11:50:11.323071,22.5660282,0.34,39.58,2907.9426,,
+472,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:50:11.403674,2025-09-03T11:50:11.405625,0.0008225,0,37.34,2743.3698,,
+473,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:50:11.516941,2025-09-03T11:50:35.361816,23.8458536,0.41,40.7,2990.229,,
+474,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:50:35.386564,2025-09-03T11:50:35.386564,0.0007994,0,37.34,2743.3698,,
+475,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:50:35.491891,2025-09-03T11:50:58.808913,23.3189544,0.52,40.7,2990.229,,
+476,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:50:58.839008,2025-09-03T11:51:20.816839,21.9780763,0.61,39.59,2908.6773,,
+477,test_face.jpg,TRUE,,,,,2025-09-03T11:51:20.924802,2025-09-03T11:51:21.009082,0.0836023,86,37.78,2775.6966,,
+478,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:51:21.032146,2025-09-03T11:51:44.827181,23.7940648,0.51,40.7,2990.229,,
+479,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:51:44.837347,2025-09-03T11:51:44.838850,0.0009594,0,37.34,2743.3698,,
+480,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:51:44.946537,2025-09-03T11:52:07.098239,22.1532517,0.42,39.59,2908.6773,,
+481,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:52:07.117931,2025-09-03T11:52:29.196316,22.0791783,0.42,39.59,2908.6773,,
+482,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:52:29.239813,2025-09-03T11:52:51.469096,22.2278826,0.55,39.59,2908.6773,,
+483,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:52:51.569620,2025-09-03T11:53:13.606925,22.0394013,0.49,39.59,2908.6773,,
+484,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:53:13.623355,2025-09-03T11:53:13.625371,0.0009314,0,37.34,2743.3698,,
+485,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:53:13.738105,2025-09-03T11:53:37.596235,23.8589866,0.59,40.7,2990.229,,
+486,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:53:37.673385,2025-09-03T11:53:37.675393,0.0009555,0,37.34,2743.3698,,
+487,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:53:37.779161,2025-09-03T11:53:37.779161,0.000902,0,37.34,2743.3698,,
+488,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:53:37.887403,2025-09-03T11:53:37.887403,0.0008868,0,37.34,2743.3698,,
+489,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:53:38.002479,2025-09-03T11:53:38.002479,0.0008352,12.5,37.34,2743.3698,,
+490,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:53:38.119809,2025-09-03T11:53:38.119809,0.0008745,0,37.34,2743.3698,,
+491,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:53:38.226049,2025-09-03T11:54:02.183645,23.9573578,0.5,40.71,2990.9637,,
+492,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:54:02.193397,2025-09-03T11:54:02.194316,0.0011678,0,37.35,2744.1045,,
+493,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:54:02.296059,2025-09-03T11:54:26.201744,23.9070348,1.02,40.71,2990.9637,,
+494,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:54:26.243661,2025-09-03T11:54:50.248959,24.0059904,0.51,40.71,2990.9637,,
+495,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:54:50.323738,2025-09-03T11:54:50.325759,0.0008318,0,37.35,2744.1045,,
+496,test_face1.jpg,FALSE,,,,,2025-09-03T11:54:50.433475,2025-09-03T11:54:50.486083,0.0557422,42.6,37.35,2744.1045,,
+497,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:54:50.543079,2025-09-03T11:54:50.544715,0.0009708,0,37.35,2744.1045,,
+498,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:54:50.655896,2025-09-03T11:54:50.655896,0.0008313,0,37.35,2744.1045,,
+499,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:54:50.762751,2025-09-03T11:55:12.797960,22.0365457,0.48,39.6,2909.412,,
+500,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:55:12.880284,2025-09-03T11:55:34.956820,22.0768347,0.42,39.6,2909.412,,
+501,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:55:35.062167,2025-09-03T11:55:35.062167,0.0009933,0,37.35,2744.1045,,
+502,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:55:35.168288,2025-09-03T11:55:58.885752,23.7174819,0.58,40.71,2990.9637,,
+503,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:55:58.988950,2025-09-03T11:56:22.470700,23.482802,0.65,40.71,2990.9637,,
+504,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:56:22.545506,2025-09-03T11:56:45.143036,22.5980862,0.68,40.71,2990.9637,,
+505,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:56:45.231960,2025-09-03T11:57:09.117034,23.8851861,0.65,40.71,2990.9637,,
+506,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:57:09.145362,2025-09-03T11:57:09.147470,0.0011944,0,37.36,2744.8392,,
+507,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:57:09.248872,2025-09-03T11:57:32.850933,23.6008606,0.39,40.71,2990.9637,,
+508,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:57:32.867312,2025-09-03T11:57:32.869842,0.0009299,0,37.36,2744.8392,,
+509,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:57:32.973408,2025-09-03T11:57:32.975423,0.0009541,0,37.36,2744.8392,,
+510,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:57:33.080629,2025-09-03T11:57:55.229449,22.1488122,0.35,39.61,2910.1467,,
+511,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:57:55.338939,2025-09-03T11:57:55.341308,0.000915,0,37.36,2744.8392,,
+512,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:57:55.445500,2025-09-03T11:57:55.445500,0.0009205,0,37.36,2744.8392,,
+513,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:57:55.565408,2025-09-03T11:57:55.565408,0.0014768,0,37.36,2744.8392,,
+514,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:57:55.670605,2025-09-03T11:58:17.837886,22.1672989,0.46,39.61,2910.1467,,
+515,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:58:17.946650,2025-09-03T11:58:41.420193,23.4741548,0.51,40.72,2991.6984,,
+516,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:58:41.507216,2025-09-03T11:59:03.418388,21.9109314,0.21,39.61,2910.1467,,
+517,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:59:03.478917,2025-09-03T11:59:03.478917,0.0008917,0,37.36,2744.8392,,
+518,test_face.jpg,TRUE,ok,,None,,2025-09-03T11:59:03.580430,2025-09-03T11:59:27.380177,23.7994042,0.51,40.72,2991.6984,,
+519,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:59:27.424754,2025-09-03T11:59:49.458952,22.0345669,0.56,39.61,2910.1467,,
+520,test_face1.jpg,FALSE,,,,,2025-09-03T11:59:49.524586,2025-09-03T11:59:49.582925,0.0587218,43,37.36,2744.8392,,
+521,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T11:59:49.639936,2025-09-03T11:59:49.640924,0.001121,0,37.36,2744.8392,,
+522,test_face1.jpg,FALSE,fail,,None,,2025-09-03T11:59:49.741506,2025-09-03T12:00:11.797320,22.0563768,0.39,39.65,2913.0855,,
+523,test_face.jpg,TRUE,,,,,2025-09-03T12:00:11.854859,2025-09-03T12:00:11.940868,0.0855084,71.7,37.4,2747.778,,
+524,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:00:11.967203,2025-09-03T12:00:33.927566,21.9624099,0.28,39.67,2914.5549,,
+525,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:00:33.976576,2025-09-03T12:00:56.048494,22.0724636,0.48,39.67,2914.5549,,
+526,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:00:56.132624,2025-09-03T12:01:20.006422,23.872274,0.52,40.73,2992.4331,,
+527,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:01:20.007933,2025-09-03T12:01:44.105674,24.1027592,0.64,40.73,2992.4331,,
+528,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:01:44.123230,2025-09-03T12:02:08.007170,23.8836427,0.45,40.73,2992.4331,,
+529,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:02:08.106287,2025-09-03T12:02:08.108048,0.0009008,0,37.41,2748.5127,,
+530,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:02:08.216091,2025-09-03T12:02:08.216091,0.0008868,0,37.41,2748.5127,,
+531,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:02:08.327513,2025-09-03T12:02:08.329840,0.0008424,0,37.41,2748.5127,,
+532,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:02:08.439731,2025-09-03T12:02:32.342089,23.9006966,0.32,40.74,2993.1678,,
+533,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:02:32.443282,2025-09-03T12:02:32.444319,0.0008921,0,37.41,2748.5127,,
+534,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:02:32.549499,2025-09-03T12:02:32.549499,0.0009221,14.3,37.41,2748.5127,,
+535,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:02:32.654429,2025-09-03T12:02:54.938201,22.2863628,0.48,39.68,2915.2896,,
+536,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:02:54.954643,2025-09-03T12:03:16.846013,21.8903762,0.49,39.68,2915.2896,,
+537,test_face1.jpg,FALSE,,,,,2025-09-03T12:03:16.906604,2025-09-03T12:03:16.964209,0.0619713,57.3,37.41,2748.5127,,
+538,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:03:17.015003,2025-09-03T12:03:17.016709,0.001013,0,37.41,2748.5127,,
+539,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:03:17.125321,2025-09-03T12:03:17.128571,0.0011117,0,37.41,2748.5127,,
+540,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:03:17.234105,2025-09-03T12:03:41.206299,23.9718177,0.58,40.74,2993.1678,,
+541,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:03:41.292425,2025-09-03T12:04:05.241712,23.9495652,0.64,40.74,2993.1678,,
+542,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:04:05.263793,2025-09-03T12:04:29.165789,23.9053678,0.52,40.74,2993.1678,,
+543,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:04:29.171355,2025-09-03T12:04:53.105621,23.9332258,0.58,40.74,2993.1678,,
+544,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:04:53.161401,2025-09-03T12:05:14.931664,21.7701573,0.35,39.68,2915.2896,,
+545,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:05:15.027395,2025-09-03T12:05:15.027395,0.0009463,0,37.41,2748.5127,,
+546,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:05:15.131203,2025-09-03T12:05:37.601462,22.4688801,0.28,39.68,2915.2896,,
+547,test_face1.jpg,FALSE,,,,,2025-09-03T12:05:37.622833,2025-09-03T12:05:37.673500,0.050715,43,37.41,2748.5127,,
+548,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:05:37.729447,2025-09-03T12:05:59.863322,22.1351384,0.59,39.68,2915.2896,,
+549,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:05:59.873578,2025-09-03T12:05:59.873578,0.0009181,0,37.41,2748.5127,,
+550,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:05:59.977826,2025-09-03T12:06:21.957768,21.983042,0.49,39.68,2915.2896,,
+551,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:06:21.998022,2025-09-03T12:06:21.998022,0.0009538,0,37.41,2748.5127,,
+552,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:06:22.107374,2025-09-03T12:06:43.954620,21.8464176,0.7,39.68,2915.2896,,
+553,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:06:43.967944,2025-09-03T12:07:05.825183,21.8572475,0.42,39.68,2915.2896,,
+554,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:07:05.921694,2025-09-03T12:07:28.123348,22.2010784,0.68,39.68,2915.2896,,
+555,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:07:28.178171,2025-09-03T12:07:50.303034,22.1236599,0.35,39.69,2916.0243,,
+556,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:07:50.343020,2025-09-03T12:07:50.343561,0.0009383,0,37.42,2749.2474,,
+557,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:07:50.452960,2025-09-03T12:08:14.729343,24.2788951,0.45,40.75,2993.9025,,
+558,test_face.jpg,TRUE,,,,,2025-09-03T12:08:14.818423,2025-09-03T12:08:14.900424,0.0837772,62.5,37.87,2782.3089,,
+559,test_face.jpg,TRUE,,,,[WinError 10054] An existing connection was forcibly closed by the remote host,2025-09-03T12:08:14.932882,2025-09-03T12:08:15.009047,0.0761607,71,37.87,2782.3089,,
+560,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:08:15.041191,2025-09-03T12:08:37.158008,22.1158939,0.52,39.7,2916.759,,
+561,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:08:37.186207,2025-09-03T12:09:01.013022,23.8275127,0.64,40.75,2993.9025,,
+562,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:09:01.130033,2025-09-03T12:09:25.177989,24.0502646,0.32,40.75,2993.9025,,
+563,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:09:25.234910,2025-09-03T12:09:25.234910,0.0009877,0,37.43,2749.9821,,
+564,test_face1.jpg,FALSE,,,,,2025-09-03T12:09:25.336034,2025-09-03T12:09:25.392577,0.0562407,37.5,37.43,2749.9821,,
+565,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:09:25.446235,2025-09-03T12:09:47.678351,22.2332429,0.51,39.7,2916.759,,
+566,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:09:47.710043,2025-09-03T12:10:11.617641,23.9076124,0.39,40.75,2993.9025,,
+567,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:10:11.634399,2025-09-03T12:10:11.634399,0.0008879,0,37.43,2749.9821,,
+568,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:10:11.741233,2025-09-03T12:10:11.742828,0.0010142,0,37.43,2749.9821,,
+569,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:10:11.851081,2025-09-03T12:10:35.595590,23.7435231,0.71,40.75,2993.9025,,
+570,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:10:35.603979,2025-09-03T12:10:57.709027,22.1057699,0.52,39.7,2916.759,,
+571,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:10:57.810336,2025-09-03T12:10:57.812539,0.000965,0,37.43,2749.9821,,
+572,test_face.jpg,TRUE,,,,,2025-09-03T12:10:57.923154,2025-09-03T12:10:58.002646,0.0800466,71.7,37.88,2783.0436,,
+573,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:10:58.026591,2025-09-03T12:11:20.052353,22.0260708,0.56,39.7,2916.759,,
+574,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:11:20.119993,2025-09-03T12:11:20.119993,0.0009333,0,37.43,2749.9821,,
+575,test_face1.jpg,FALSE,,,,,2025-09-03T12:11:20.234990,2025-09-03T12:11:20.289074,0.0559528,57.3,37.43,2749.9821,,
+576,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:11:20.347337,2025-09-03T12:11:42.406035,22.0588846,0.42,39.7,2916.759,,
+577,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:11:42.444600,2025-09-03T12:12:06.372012,23.9265009,0.58,40.76,2994.6372,,
+578,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:12:06.416475,2025-09-03T12:12:06.416475,0.0008761,0,37.43,2749.9821,,
+579,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:12:06.524411,2025-09-03T12:12:06.526429,0.0008743,0,37.43,2749.9821,,
+580,test_face1.jpg,FALSE,,,,,2025-09-03T12:12:06.639466,2025-09-03T12:12:06.699228,0.0587031,56.8,37.43,2749.9821,,
+581,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:12:06.747610,2025-09-03T12:12:06.747610,0.0011631,0,37.44,2750.7168,,
+582,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:12:06.852709,2025-09-03T12:12:28.847648,21.9972666,0.42,39.7,2916.759,,
+583,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:12:28.927864,2025-09-03T12:12:28.927864,0.000935,0,37.44,2750.7168,,
+584,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:12:29.030138,2025-09-03T12:12:51.167376,22.1371785,0.28,39.7,2916.759,,
+585,test_face.jpg,TRUE,,,,,2025-09-03T12:12:51.222292,2025-09-03T12:12:51.312248,0.0905012,71,37.88,2783.0436,,
+586,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:12:51.335927,2025-09-03T12:12:51.337438,0.0008146,0,37.88,2783.0436,,
+587,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:12:51.449818,2025-09-03T12:12:51.452257,0.0009262,0,37.88,2783.0436,,
+588,test_face.jpg,TRUE,,,,,2025-09-03T12:12:51.559077,2025-09-03T12:12:51.641926,0.0822804,83.1,37.44,2750.7168,,
+589,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:12:51.660779,2025-09-03T12:12:51.662292,0.0005443,0,37.44,2750.7168,,
+590,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:12:51.774549,2025-09-03T12:13:15.371822,23.5958123,0.76,40.77,2995.3719,,
+591,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:13:15.439041,2025-09-03T12:13:37.562016,22.1234342,0.48,39.71,2917.4937,,
+592,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:13:37.580542,2025-09-03T12:13:37.582056,0.0019648,0,37.44,2750.7168,,
+593,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:13:37.688051,2025-09-03T12:13:37.690172,0.0009114,0,37.44,2750.7168,,
+594,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:13:37.790915,2025-09-03T12:13:37.792286,0.0007912,0,37.49,2754.3903,,
+595,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:13:37.900093,2025-09-03T12:14:00.178629,22.2773976,0.44,39.51,2902.7997,,
+596,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:14:00.272120,2025-09-03T12:14:00.272120,0.0009423,0,37.45,2751.4515,,
+597,test_face1.jpg,FALSE,,,,,2025-09-03T12:14:00.381794,2025-09-03T12:14:00.433586,0.0509821,43,37.46,2752.1862,,
+598,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:14:00.487052,2025-09-03T12:14:00.487052,0.0009136,14.3,37.46,2752.1862,,
+599,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:14:00.601845,2025-09-03T12:14:00.601845,0.0007985,0,37.46,2752.1862,,
+600,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:14:00.708822,2025-09-03T12:14:00.708822,0.0009104,0,37.46,2752.1862,,
+601,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:14:00.812899,2025-09-03T12:14:00.814919,0.0018566,0,37.46,2752.1862,,
+602,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:14:00.922907,2025-09-03T12:14:25.074870,24.1519696,0.96,40.78,2996.1066,,
+603,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:14:25.095541,2025-09-03T12:14:47.501416,22.4056541,0.34,39.52,2903.5344,,
+604,test_face1.jpg,FALSE,,,,,2025-09-03T12:14:47.503743,2025-09-03T12:14:47.576338,0.0726456,71.7,37.46,2752.1862,,
+605,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:14:47.608146,2025-09-03T12:14:47.608146,0.0009445,0,37.46,2752.1862,,
+606,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:14:47.720188,2025-09-03T12:14:47.721996,0.0011942,0,37.46,2752.1862,,
+607,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:14:47.826151,2025-09-03T12:14:47.826151,0.0008993,0,37.46,2752.1862,,
+608,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:14:47.931774,2025-09-03T12:14:47.932212,0.0010856,0,37.46,2752.1862,,
+609,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:14:48.038466,2025-09-03T12:15:09.983678,21.9447023,0.28,39.52,2903.5344,,
+610,test_face1.jpg,FALSE,,,,,2025-09-03T12:15:09.986363,2025-09-03T12:15:10.036023,0.0523807,57.3,37.46,2752.1862,,
+611,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:15:10.101546,2025-09-03T12:15:33.916277,23.8177883,0.31,40.79,2996.8413,,
+612,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:15:34.003589,2025-09-03T12:15:34.003589,0.0009786,0,37.46,2752.1862,,
+613,test_face1.jpg,FALSE,,,,,2025-09-03T12:15:34.111537,2025-09-03T12:15:34.166741,0.0552761,57.3,37.46,2752.1862,,
+614,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:15:34.223774,2025-09-03T12:15:34.223774,0.0008154,0,37.46,2752.1862,,
+615,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:15:34.341646,2025-09-03T12:15:57.082554,22.7405381,0.42,39.52,2903.5344,,
+616,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:15:57.098943,2025-09-03T12:16:20.465182,23.3674046,0.52,40.79,2996.8413,,
+617,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:16:20.571343,2025-09-03T12:16:20.571343,0.0009509,0,37.59,2761.7373,,
+618,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:16:20.673445,2025-09-03T12:16:42.329005,21.656116,0.5,39.79,2923.3713,,
+619,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:16:42.411488,2025-09-03T12:16:42.411488,0.0010426,0,37.59,2761.7373,,
+620,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:16:42.515135,2025-09-03T12:16:42.515135,0.0008948,0,37.59,2761.7373,,
+621,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:16:42.621317,2025-09-03T12:16:42.623526,0.0009904,0,37.59,2761.7373,,
+622,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:16:42.733780,2025-09-03T12:17:04.833753,22.1009318,0.56,39.79,2923.3713,,
+623,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:17:04.883438,2025-09-03T12:17:28.651257,23.7682774,0.58,39.99,2938.0653,,
+624,test_face1.jpg,FALSE,,,,,2025-09-03T12:17:28.696276,2025-09-03T12:17:28.754635,0.0617525,43,37.6,2762.472,,
+625,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:17:28.812284,2025-09-03T12:17:51.037381,22.225038,0.32,39.79,2923.3713,,
+626,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:17:51.101034,2025-09-03T12:18:14.690545,23.5877485,0.59,39.99,2938.0653,,
+627,test_face1.jpg,FALSE,,,,,2025-09-03T12:18:14.697277,2025-09-03T12:18:14.758278,0.0617175,57.3,37.6,2762.472,,
+628,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:18:14.805919,2025-09-03T12:18:14.807933,0.0009631,0,37.6,2762.472,,
+629,test_face1.jpg,FALSE,,,,,2025-09-03T12:18:14.919273,2025-09-03T12:18:14.962695,0.0428179,43,37.6,2762.472,,
+630,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:18:15.027506,2025-09-03T12:18:37.367079,22.3385776,0.58,39.79,2923.3713,,
+631,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:18:37.453790,2025-09-03T12:18:37.454804,0.0009693,0,37.6,2762.472,,
+632,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:18:37.570779,2025-09-03T12:19:01.902722,24.3336371,0.71,40.03,2941.0041,,
+633,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:19:01.920775,2025-09-03T12:19:24.195793,22.2745062,0.89,39.72,2918.2284,,
+634,test_face.jpg,TRUE,,,,,2025-09-03T12:19:24.211279,2025-09-03T12:19:24.284006,0.0723919,57.3,37.66,2766.8802,,
+635,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:19:24.317081,2025-09-03T12:19:48.580811,24.2621933,0.44,40.03,2941.0041,,
+636,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:19:48.645161,2025-09-03T12:20:11.116808,22.4714184,0.41,39.72,2918.2284,,
+637,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:20:11.214896,2025-09-03T12:20:33.223099,22.0074986,0.63,39.72,2918.2284,,
+638,test_face.jpg,TRUE,,,,,2025-09-03T12:20:33.225622,2025-09-03T12:20:33.310595,0.0854691,62.5,37.66,2766.8802,,
+639,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:20:33.340413,2025-09-03T12:20:55.272865,21.9338306,0.77,39.72,2918.2284,,
+640,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:20:55.350186,2025-09-03T12:20:55.350186,0.0010452,0,37.66,2766.8802,,
+641,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:20:55.463691,2025-09-03T12:21:19.376233,23.9126887,0.51,40.04,2941.7388,,
+642,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:21:19.410102,2025-09-03T12:21:41.727324,22.3173915,0.28,39.73,2918.9631,,
+643,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:21:41.810422,2025-09-03T12:21:41.810422,0.0008405,0,37.67,2767.6149,,
+644,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:21:41.918412,2025-09-03T12:22:04.190704,22.2718911,0.42,39.73,2918.9631,,
+645,test_face1.jpg,FALSE,,,,,2025-09-03T12:22:04.224109,2025-09-03T12:22:04.276009,0.0546016,42.6,37.67,2767.6149,,
+646,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:22:04.332048,2025-09-03T12:22:04.332048,0.0008713,0,37.67,2767.6149,,
+647,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:22:04.436062,2025-09-03T12:22:28.333808,23.8976027,0.32,40.04,2941.7388,,
+648,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:22:28.407854,2025-09-03T12:22:52.524679,24.1166657,0.7,40.04,2941.7388,,
+649,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:22:52.585457,2025-09-03T12:22:52.585457,0.0010473,0,37.67,2767.6149,,
+650,test_face.jpg,TRUE,,,,,2025-09-03T12:22:52.686207,2025-09-03T12:22:52.765060,0.0789092,71,37.67,2767.6149,,
+651,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:22:52.799999,2025-09-03T12:23:16.665616,23.8680871,0.51,40.04,2941.7388,,
+652,test_face1.jpg,FALSE,,,,,2025-09-03T12:23:16.750039,2025-09-03T12:23:16.809776,0.0601154,57.3,37.67,2767.6149,,
+653,test_face.jpg,TRUE,,,,[WinError 10054] An existing connection was forcibly closed by the remote host,2025-09-03T12:23:16.857979,2025-09-03T12:23:16.931993,0.0728881,71.7,37.67,2767.6149,,
+654,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:23:16.965622,2025-09-03T12:23:39.031787,22.0694847,0.78,39.73,2918.9631,,
+655,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:23:39.098750,2025-09-03T12:24:02.905114,23.806275,0.59,40.04,2941.7388,,
+656,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:24:02.951696,2025-09-03T12:24:02.951696,0.0011759,0,37.67,2767.6149,,
+657,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:24:03.057695,2025-09-03T12:24:25.342765,22.2848893,0.38,39.73,2918.9631,,
+658,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:24:25.450421,2025-09-03T12:24:49.423330,23.9753724,0.69,40.05,2942.4735,,
+659,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:24:49.522135,2025-09-03T12:25:13.323303,23.8021913,0.88,40.05,2942.4735,,
+660,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:25:13.343608,2025-09-03T12:25:35.609613,22.2669787,0.48,39.74,2919.6978,,
+661,test_face1.jpg,FALSE,,,,,2025-09-03T12:25:35.699172,2025-09-03T12:25:35.753658,0.0567295,57.3,37.68,2768.3496,,
+662,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:25:35.816017,2025-09-03T12:25:35.816017,0.0009242,0,37.68,2768.3496,,
+663,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:25:35.928319,2025-09-03T12:25:35.929436,0.0009533,0,37.68,2768.3496,,
+664,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:25:36.040350,2025-09-03T12:25:36.040350,0.0010345,0,37.68,2768.3496,,
+665,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:25:36.147613,2025-09-03T12:26:00.223453,24.0754776,0.6,40.05,2942.4735,,
+666,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:26:00.313248,2025-09-03T12:26:00.315000,0.0013312,0,37.68,2768.3496,,
+667,test_face.jpg,TRUE,,,,,2025-09-03T12:26:00.424668,2025-09-03T12:26:00.501777,0.0762049,71.7,37.68,2768.3496,,
+668,test_face1.jpg,FALSE,,,,,2025-09-03T12:26:00.533180,2025-09-03T12:26:00.582041,0.0505288,57.3,39.74,2919.6978,,
+669,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:26:00.640740,2025-09-03T12:26:24.599409,23.962564,0.38,40.6,2982.882,,
+670,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:26:24.663191,2025-09-03T12:26:47.547711,22.8851337,0.43,40.05,2942.4735,,
+671,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:26:47.642614,2025-09-03T12:27:11.288953,23.6458913,0.52,40.05,2942.4735,,
+672,test_face1.jpg,FALSE,,,,,2025-09-03T12:27:11.316525,2025-09-03T12:27:11.371276,0.0554023,37.5,37.68,2768.3496,,
+673,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:27:11.431801,2025-09-03T12:27:33.448814,22.0178652,0.38,39.74,2919.6978,,
+674,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:27:33.461071,2025-09-03T12:27:55.590240,22.1298224,0.26,39.74,2919.6978,,
+675,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:27:55.668856,2025-09-03T12:27:55.671047,0.0008811,0,37.68,2768.3496,,
+676,test_face.jpg,TRUE,,,,,2025-09-03T12:27:55.782231,2025-09-03T12:27:55.858765,0.0780818,57.3,37.68,2768.3496,,
+677,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:27:55.891713,2025-09-03T12:28:18.116289,22.2244263,0.55,39.74,2919.6978,,
+678,test_face1.jpg,FALSE,,,,,2025-09-03T12:28:18.162187,2025-09-03T12:28:18.220643,0.0575014,43,37.68,2768.3496,,
+679,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:28:18.268681,2025-09-03T12:28:42.148879,23.8792931,0.9,40.05,2942.4735,,
+680,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:28:42.244462,2025-09-03T12:29:04.558672,22.3150267,0.28,39.74,2919.6978,,
+681,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:29:04.610423,2025-09-03T12:29:04.610423,0.0008865,0,37.68,2768.3496,,
+682,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:29:04.716954,2025-09-03T12:29:28.789799,24.07338,0.45,40.06,2943.2082,,
+683,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:29:28.865054,2025-09-03T12:29:28.865054,0.0011344,0,37.69,2769.0843,,
+684,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:29:28.975081,2025-09-03T12:29:28.975081,0.0010537,0,37.69,2769.0843,,
+685,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:29:29.085051,2025-09-03T12:29:51.325177,22.239725,0.39,39.75,2920.4325,,
+686,test_face.jpg,TRUE,,,,,2025-09-03T12:29:51.418258,2025-09-03T12:29:51.500412,0.0824968,71.7,39.27,2885.1669,,
+687,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:29:51.524170,2025-09-03T12:29:51.524170,0.0008959,0,37.69,2769.0843,,
+688,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:29:51.638385,2025-09-03T12:30:13.718504,22.0790558,0.56,39.75,2920.4325,,
+689,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:30:13.748444,2025-09-03T12:30:13.750511,0.0025763,0,37.69,2769.0843,,
+690,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:30:13.862073,2025-09-03T12:30:35.980952,22.1187613,0.62,39.75,2920.4325,,
+691,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:30:36.013564,2025-09-03T12:30:36.013564,0.0009778,0,37.69,2769.0843,,
+692,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:30:36.121941,2025-09-03T12:30:36.121941,0.000887,0,37.69,2769.0843,,
+693,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:30:36.228364,2025-09-03T12:30:36.228364,0.001057,0,37.69,2769.0843,,
+694,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:30:36.335095,2025-09-03T12:30:58.128380,21.794601,0.59,39.75,2920.4325,,
+695,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:30:58.133377,2025-09-03T12:31:22.229809,24.0993492,0.45,40.06,2943.2082,,
+696,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:31:22.238174,2025-09-03T12:31:44.194047,21.955379,0.59,39.75,2920.4325,,
+697,test_face.jpg,TRUE,,,,,2025-09-03T12:31:44.296141,2025-09-03T12:31:44.382358,0.084999,86,39.27,2885.1669,,
+698,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:31:44.412106,2025-09-03T12:31:44.412106,0.0008092,0,37.7,2769.819,,
+699,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:31:44.523018,2025-09-03T12:32:06.768156,22.2502273,0.28,39.85,2927.7795,,
+700,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:32:06.827960,2025-09-03T12:32:28.897706,22.0705657,0.42,39.75,2920.4325,,
+701,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:32:28.978061,2025-09-03T12:32:28.980130,0.0009464,0,37.7,2769.819,,
+702,test_face.jpg,TRUE,,,,,2025-09-03T12:32:29.097673,2025-09-03T12:32:29.178060,0.0791509,50,39.27,2885.1669,,
+703,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:32:29.214039,2025-09-03T12:32:53.169797,23.9551244,0.69,40.07,2943.9429,,
+704,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:32:53.269151,2025-09-03T12:33:16.923729,23.6555244,0.52,40.07,2943.9429,,
+705,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:33:16.938342,2025-09-03T12:33:40.845179,23.9068987,0.38,40.07,2943.9429,,
+706,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:33:40.904606,2025-09-03T12:33:40.904606,0.0009246,0,37.7,2769.819,,
+707,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:33:41.017571,2025-09-03T12:34:03.169221,22.1510479,0.31,39.76,2921.1672,,
+708,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:34:03.227644,2025-09-03T12:34:27.127334,23.8991273,0.57,40.62,2984.3514,,
+709,test_face1.jpg,FALSE,,,,,2025-09-03T12:34:27.169770,2025-09-03T12:34:27.223024,0.0554784,67.2,37.7,2769.819,,
+710,test_face.jpg,TRUE,,,,,2025-09-03T12:34:27.271731,2025-09-03T12:34:27.357542,0.0840291,62.5,39.28,2885.9016,,
+711,test_face1.jpg,FALSE,,,,,2025-09-03T12:34:27.385096,2025-09-03T12:34:27.440720,0.055784,56.8,37.7,2769.819,,
+712,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:34:27.500468,2025-09-03T12:34:51.279963,23.7797155,0.46,40.07,2943.9429,,
+713,test_face.jpg,TRUE,,,,,2025-09-03T12:34:51.287402,2025-09-03T12:34:51.369197,0.0825732,71.7,37.7,2769.819,,
+714,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:34:51.394360,2025-09-03T12:35:14.741278,23.3463191,0.59,40.07,2943.9429,,
+715,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:35:14.811995,2025-09-03T12:35:37.511343,22.6986643,0.4,39.76,2921.1672,,
+716,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:35:37.552332,2025-09-03T12:35:59.446353,21.8943675,0.55,39.76,2921.1672,,
+717,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:35:59.493316,2025-09-03T12:36:23.292693,23.7999348,0.46,40.08,2944.6776,,
+718,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:36:23.299268,2025-09-03T12:36:23.301389,0.0010417,0,38.15,2802.8805,,
+719,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:36:23.411841,2025-09-03T12:36:23.411841,0.0008631,0,38.15,2802.8805,,
+720,test_face1.jpg,FALSE,,,,,2025-09-03T12:36:23.525399,2025-09-03T12:36:23.578717,0.0528648,49.9,37.71,2770.5537,,
+721,test_face1.jpg,FALSE,,,,,2025-09-03T12:36:23.630864,2025-09-03T12:36:23.687806,0.056916,37.5,39.86,2928.5142,,
+722,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:36:23.747934,2025-09-03T12:36:46.408727,22.6592253,0.34,40.66,2987.2902,,
+723,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:36:46.497320,2025-09-03T12:36:46.497320,0.0010936,0,39.87,2929.2489,,
+724,test_face.jpg,TRUE,,,,,2025-09-03T12:36:46.613728,2025-09-03T12:36:46.692122,0.0785671,71.7,39.87,2929.2489,,
+725,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:36:46.723277,2025-09-03T12:36:46.723277,0.000877,0,39.87,2929.2489,,
+726,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:36:46.835428,2025-09-03T12:37:08.871702,22.03918,0.42,39.77,2921.9019,,
+727,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:37:08.875388,2025-09-03T12:37:33.011036,24.1370064,0.5,40.63,2985.0861,,
+728,test_face1.jpg,FALSE,,,,,2025-09-03T12:37:33.064658,2025-09-03T12:37:33.119629,0.0555878,42.6,37.71,2770.5537,,
+729,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:37:33.174606,2025-09-03T12:37:56.929400,23.7545861,0.58,40.08,2944.6776,,
+730,test_face.jpg,TRUE,,,,,2025-09-03T12:37:56.959696,2025-09-03T12:37:57.036549,0.0826767,57.3,39.29,2886.6363,,
+731,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:37:57.061376,2025-09-03T12:38:19.106790,22.0470506,0.69,39.86,2928.5142,,
+732,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:38:19.186507,2025-09-03T12:38:41.203097,22.0160266,0.76,39.77,2921.9019,,
+733,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:38:41.296766,2025-09-03T12:39:03.458729,22.1617344,0.42,39.77,2921.9019,,
+734,test_face1.jpg,FALSE,,,,,2025-09-03T12:39:03.476994,2025-09-03T12:39:03.531928,0.0578664,42.6,39.77,2921.9019,,
+735,test_face.jpg,TRUE,,,,,2025-09-03T12:39:03.580116,2025-09-03T12:39:03.666982,0.0862989,86,39.84,2927.0448,,
+736,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:39:03.683906,2025-09-03T12:39:03.683906,0.0011671,0,39.84,2927.0448,,
+737,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:39:03.790991,2025-09-03T12:39:25.938745,22.1487304,0.39,39.88,2929.9836,,
+738,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:39:25.949591,2025-09-03T12:39:49.811489,23.8606401,0.82,40.67,2988.0249,,
+739,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:39:49.883143,2025-09-03T12:40:11.828472,21.9442514,0.28,39.78,2922.6366,,
+740,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:40:11.904457,2025-09-03T12:40:11.906478,0.0010517,0,37.72,2771.2884,,
+741,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:40:12.021652,2025-09-03T12:40:12.021652,0.0009442,0,37.72,2771.2884,,
+742,test_face1.jpg,FALSE,,,,,2025-09-03T12:40:12.136451,2025-09-03T12:40:12.190188,0.0546858,42.6,37.72,2771.2884,,
+743,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:40:12.246497,2025-09-03T12:40:35.921309,23.6751238,0.52,40.09,2945.4123,,
+744,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:40:35.993119,2025-09-03T12:40:35.995137,0.0009466,0,38.16,2803.6152,,
+745,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:40:36.107933,2025-09-03T12:40:59.716238,23.6075695,0.83,40.09,2945.4123,,
+746,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:40:59.807191,2025-09-03T12:40:59.808156,0.0008267,0,38.16,2803.6152,,
+747,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:40:59.912785,2025-09-03T12:40:59.912785,0.0009173,0,38.16,2803.6152,,
+748,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:41:00.021191,2025-09-03T12:41:00.021191,0.0011038,0,38.16,2803.6152,,
+749,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:41:00.131984,2025-09-03T12:41:00.131984,0.0009091,0,38.16,2803.6152,,
+750,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:41:00.248662,2025-09-03T12:41:00.248662,0.0009148,0,38.16,2803.6152,,
+751,test_face.jpg,TRUE,,,,,2025-09-03T12:41:00.353507,2025-09-03T12:41:00.428275,0.0748828,71.7,39.3,2887.371,,
+752,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:41:00.462312,2025-09-03T12:41:00.462312,0.0009888,0,39.3,2887.371,,
+753,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:41:00.572478,2025-09-03T12:41:00.572478,0.000892,0,39.3,2887.371,,
+754,test_face1.jpg,FALSE,,,,,2025-09-03T12:41:00.674287,2025-09-03T12:41:00.726369,0.0536007,57.3,39.78,2922.6366,,
+755,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:41:00.786526,2025-09-03T12:41:23.025879,22.2387815,0.37,39.79,2923.3713,,
+756,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:41:23.030699,2025-09-03T12:41:45.233921,22.2026886,0.35,39.88,2929.9836,,
+757,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:41:45.246095,2025-09-03T12:42:07.560435,22.3139487,0.52,39.88,2929.9836,,
+758,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:42:07.661021,2025-09-03T12:42:31.616605,23.955851,0.45,40.68,2988.7596,,
+759,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:42:31.716916,2025-09-03T12:42:31.717936,0.0012696,0,39.89,2930.7183,,
+760,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:42:31.826142,2025-09-03T12:42:55.555913,23.731315,0.46,40.68,2988.7596,,
+761,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:42:55.623891,2025-09-03T12:43:17.735422,22.1112455,0.35,39.89,2930.7183,,
+762,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:43:17.808693,2025-09-03T12:43:17.808693,0.0010835,0,37.74,2772.7578,,
+763,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:43:17.911016,2025-09-03T12:43:17.911016,0.0007987,0,37.74,2772.7578,,
+764,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:43:18.015533,2025-09-03T12:43:40.349333,22.3345883,0.34,39.79,2923.3713,,
+765,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:43:40.357243,2025-09-03T12:44:04.324536,23.9659472,0.45,40.11,2946.8817,,
+766,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:44:04.405606,2025-09-03T12:44:28.330446,23.924337,0.58,40.11,2946.8817,,
+767,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:44:28.332252,2025-09-03T12:44:52.385062,24.0549515,0.41,40.11,2946.8817,,
+768,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:44:52.398459,2025-09-03T12:45:14.465091,22.069817,0.35,39.89,2930.7183,,
+769,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:45:14.480046,2025-09-03T12:45:36.679411,22.1992202,0.48,39.79,2923.3713,,
+770,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:45:36.782787,2025-09-03T12:45:36.782787,0.0009409,0,39.79,2923.3713,,
+771,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:45:36.892142,2025-09-03T12:46:00.679257,23.7859656,0.51,40.65,2986.5555,,
+772,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:46:00.765235,2025-09-03T12:46:22.984914,22.2263474,0.56,39.89,2930.7183,,
+773,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:46:23.069667,2025-09-03T12:46:23.069667,0.000876,0,37.74,2772.7578,,
+774,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:46:23.177853,2025-09-03T12:46:44.864902,21.6920998,0.5,39.79,2923.3713,,
+775,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:46:44.871518,2025-09-03T12:47:07.708704,22.8364875,0.34,39.89,2930.7183,,
+776,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:47:07.796831,2025-09-03T12:47:29.818869,22.0213035,0.56,39.91,2932.1877,,
+777,test_face1.jpg,FALSE,,,,,2025-09-03T12:47:29.862875,2025-09-03T12:47:29.920032,0.0565605,43,39.85,2927.7795,,
+778,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:47:29.976555,2025-09-03T12:47:53.826388,23.8485597,0.58,40.11,2946.8817,,
+779,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:47:53.876399,2025-09-03T12:48:17.907395,24.0301974,0.64,40.11,2946.8817,,
+780,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:48:18.001041,2025-09-03T12:48:40.221467,22.2200278,0.35,39.86,2928.5142,,
+781,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:48:40.228547,2025-09-03T12:49:02.282608,22.0544928,0.45,39.86,2928.5142,,
+782,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:49:02.347648,2025-09-03T12:49:24.561660,22.2153703,0.55,39.91,2932.1877,,
+783,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:49:24.639469,2025-09-03T12:49:24.639469,0.0008918,0,39.91,2932.1877,,
+784,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:49:24.741103,2025-09-03T12:49:48.624381,23.8832269,0.58,40.7,2990.229,,
+785,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:49:48.652660,2025-09-03T12:50:10.829784,22.1779013,0.35,39.86,2928.5142,,
+786,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:50:10.858049,2025-09-03T12:50:34.076454,23.2189542,0.72,40.12,2947.6164,,
+787,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:50:34.113974,2025-09-03T12:50:55.998320,21.8846718,0.27,39.91,2932.1877,,
+788,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:50:56.090659,2025-09-03T12:51:19.836167,23.7450031,0.52,40.71,2990.9637,,
+789,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:51:19.884162,2025-09-03T12:51:19.884162,0.001031,0,37.78,2775.6966,,
+790,test_face1.jpg,FALSE,,,,,2025-09-03T12:51:19.998896,2025-09-03T12:51:20.056565,0.0563222,43,37.77,2774.9619,,
+791,test_face.jpg,TRUE,,,,,2025-09-03T12:51:20.116021,2025-09-03T12:51:20.196175,0.0796317,71.7,39.32,2888.8404,,
+792,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:51:20.223986,2025-09-03T12:51:20.223986,0.0008961,0,39.32,2888.8404,,
+793,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:51:20.329356,2025-09-03T12:51:20.329356,0.0012854,0,39.32,2888.8404,,
+794,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:51:20.438930,2025-09-03T12:51:20.438930,0.0009103,14.2,39.32,2888.8404,,
+795,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:51:20.543297,2025-09-03T12:51:42.494091,21.9546843,0.54,39.91,2932.1877,,
+796,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:51:42.502178,2025-09-03T12:52:06.198572,23.6965661,0.65,40.71,2990.9637,,
+797,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:52:06.250961,2025-09-03T12:52:28.261136,22.0115219,0.63,39.86,2928.5142,,
+798,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:52:28.281905,2025-09-03T12:52:52.135182,23.8529928,0.7,40.12,2947.6164,,
+799,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:52:52.188895,2025-09-03T12:52:52.188895,0.001103,0,37.78,2775.6966,,
+800,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:52:52.297484,2025-09-03T12:53:15.920085,23.6244811,0.71,40.12,2947.6164,,
+801,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:53:16.003586,2025-09-03T12:53:38.025479,22.0230072,0.52,39.92,2932.9224,,
+802,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:53:38.114847,2025-09-03T12:54:02.637122,24.5236487,0.74,40.71,2990.9637,,
+803,test_face1.jpg,FALSE,,,,,2025-09-03T12:54:02.713415,2025-09-03T12:54:02.783440,0.0713708,66.5,39.86,2928.5142,,
+804,test_face.jpg,TRUE,,,,,2025-09-03T12:54:02.821032,2025-09-03T12:54:02.918430,0.0987836,62.5,39.88,2929.9836,,
+805,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:54:02.932532,2025-09-03T12:54:32.395935,29.4654005,0.78,40.68,2988.7596,,
+806,test_face.jpg,TRUE,,,,,2025-09-03T12:54:32.404594,2025-09-03T12:54:32.505530,0.1003412,86,37.78,2775.6966,,
+807,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:54:32.511630,2025-09-03T12:54:32.513444,0.0011486,0,37.78,2775.6966,,
+808,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:54:32.623327,2025-09-03T12:55:01.796463,29.1718032,0.42,40.12,2947.6164,,
+809,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:55:01.805977,2025-09-03T12:55:31.293240,29.4885247,0.68,40.12,2947.6164,,
+810,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:55:31.355921,2025-09-03T12:55:31.355921,0.0011074,0,39.34,2890.3098,,
+811,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:55:31.463438,2025-09-03T12:56:00.771204,29.3072522,0.64,40.13,2948.3511,,
+812,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:56:00.829670,2025-09-03T12:56:28.374448,27.5447063,0.62,39.93,2933.6571,,
+813,test_face.jpg,TRUE,,,,[WinError 10054] An existing connection was forcibly closed by the remote host,2025-09-03T12:56:28.439731,2025-09-03T12:56:28.537714,0.0973458,99.4,37.79,2776.4313,,
+814,test_face.jpg,TRUE,,,,[WinError 10054] An existing connection was forcibly closed by the remote host,2025-09-03T12:56:28.543546,2025-09-03T12:56:28.654871,0.112824,50.15,40.13,2948.3511,,
+815,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:56:28.762958,2025-09-03T12:56:58.880246,30.1157892,0.61,40.13,2948.3511,,
+816,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:56:58.909160,2025-09-03T12:57:28.700905,29.7907456,0.41,40.14,2949.0858,,
+817,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:57:28.725765,2025-09-03T12:57:57.932363,29.2068857,0.63,40.14,2949.0858,,
+818,test_face1.jpg,FALSE,,,,,2025-09-03T12:57:57.988035,2025-09-03T12:57:58.061228,0.0714995,50,37.79,2776.4313,,
+819,test_face1.jpg,FALSE,,,,,2025-09-03T12:57:58.105401,2025-09-03T12:57:58.179345,0.0742404,71.7,39.93,2933.6571,,
+820,test_face1.jpg,FALSE,,,,,2025-09-03T12:57:58.212594,2025-09-03T12:57:58.272451,0.0652353,66.5,39.88,2929.9836,,
+821,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:57:58.317769,2025-09-03T12:57:58.317769,0.001362,0,39.88,2929.9836,,
+822,test_face.jpg,TRUE,,,,,2025-09-03T12:57:58.422415,2025-09-03T12:57:58.532683,0.1106896,35.85,40.69,2989.4943,,
+823,test_face.jpg,TRUE,,,,,2025-09-03T12:57:58.638317,2025-09-03T12:57:58.737431,0.1020124,85.2,39.34,2890.3098,,
+824,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:57:58.748033,2025-09-03T12:58:25.712254,26.964554,0.32,39.93,2933.6571,,
+825,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:58:25.752210,2025-09-03T12:58:52.657275,26.9061025,0.57,39.88,2929.9836,,
+826,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:58:52.697501,2025-09-03T12:59:19.365057,26.6666009,0.52,39.93,2933.6571,,
+827,test_face1.jpg,FALSE,fail,,None,,2025-09-03T12:59:19.370153,2025-09-03T12:59:46.176880,26.8068901,0.2,39.88,2929.9836,,
+828,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T12:59:46.207589,2025-09-03T12:59:46.207589,0.0010145,0,39.88,2929.9836,,
+829,test_face.jpg,TRUE,ok,,None,,2025-09-03T12:59:46.316258,2025-09-03T13:00:15.208315,28.8954331,0.69,40.69,2989.4943,,
+830,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:00:15.312310,2025-09-03T13:00:41.996180,26.6822571,0.63,39.88,2929.9836,,
+831,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:00:42.012073,2025-09-03T13:01:08.603783,26.5931256,0.46,39.93,2933.6571,,
+832,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:01:08.640328,2025-09-03T13:01:08.641913,0.001299,0,39.93,2933.6571,,
+833,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:01:08.751805,2025-09-03T13:01:08.751805,0.0012558,0,39.93,2933.6571,,
+834,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:01:08.861856,2025-09-03T13:01:08.863935,0.0022152,0,39.93,2933.6571,,
+835,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:01:08.970532,2025-09-03T13:01:37.796805,28.8277621,0.43,40.73,2992.4331,,
+836,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:01:37.857344,2025-09-03T13:01:37.857344,0.001341,0,39.95,2935.1265,,
+837,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:01:37.964094,2025-09-03T13:02:04.022970,26.057119,0.42,39.89,2930.7183,,
+838,test_face1.jpg,FALSE,,,,,2025-09-03T13:02:04.044288,2025-09-03T13:02:04.107441,0.0641507,57.3,39.58,2907.9426,,
+839,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:02:04.151465,2025-09-03T13:02:30.833849,26.6813358,0.34,39.61,2910.1467,,
+840,test_face.jpg,TRUE,,,,,2025-09-03T13:02:30.858586,2025-09-03T13:02:30.961461,0.1026175,99.7,37.93,2786.7171,,
+841,test_face1.jpg,FALSE,,,,,2025-09-03T13:02:30.963910,2025-09-03T13:02:31.031580,0.0690663,66.5,39.58,2907.9426,,
+842,test_face1.jpg,FALSE,,,,,2025-09-03T13:02:31.069387,2025-09-03T13:02:31.133842,0.0630306,42.6,39.61,2910.1467,,
+843,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:02:31.176441,2025-09-03T13:02:31.176441,0.0010813,0,39.61,2910.1467,,
+844,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:02:31.283271,2025-09-03T13:02:57.758763,26.4743341,0.53,39.58,2907.9426,,
+845,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:02:57.862849,2025-09-03T13:02:57.863874,0.0012663,14.3,37.93,2786.7171,,
+846,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:02:57.971625,2025-09-03T13:03:24.781268,26.8100673,0.3,39.58,2907.9426,,
+847,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:03:24.835694,2025-09-03T13:03:24.837216,0.0011901,0,39.58,2907.9426,,
+848,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:03:24.942538,2025-09-03T13:03:24.942538,0.0011107,0,39.58,2907.9426,,
+849,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:03:25.056699,2025-09-03T13:03:25.056699,0.0010518,0,39.58,2907.9426,,
+850,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:03:25.159383,2025-09-03T13:03:25.161289,0.0012588,0,39.58,2907.9426,,
+851,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:03:25.265946,2025-09-03T13:03:25.267757,0.001753,0,39.58,2907.9426,,
+852,test_face.jpg,TRUE,,,,,2025-09-03T13:03:25.376667,2025-09-03T13:03:25.472581,0.0953571,86,37.93,2786.7171,,
+853,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:03:25.481434,2025-09-03T13:03:51.861089,26.3800659,0.59,39.62,2910.8814,,
+854,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:03:51.921548,2025-09-03T13:03:51.921548,0.0010267,0,39.61,2910.1467,,
+855,test_face.jpg,TRUE,,,,,2025-09-03T13:03:52.028497,2025-09-03T13:03:52.133194,0.1043444,86,40.04,2941.7388,,
+856,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:03:52.137424,2025-09-03T13:03:52.139271,0.0009492,0,40.04,2941.7388,,
+857,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:03:52.246438,2025-09-03T13:03:52.246438,0.0011387,0,40.04,2941.7388,,
+858,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:03:52.358009,2025-09-03T13:04:18.875377,26.517022,0.23,39.58,2907.9426,,
+859,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:04:18.977258,2025-09-03T13:04:47.521188,28.5518913,0.35,40.8,2997.576,,
+860,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:04:47.614852,2025-09-03T13:05:16.108377,28.4946365,0.45,40.74,2993.1678,,
+861,test_face.jpg,TRUE,,,,,2025-09-03T13:05:16.145898,2025-09-03T13:05:16.256289,0.1082119,85.2,39.95,2935.1265,,
+862,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:05:16.257623,2025-09-03T13:05:41.924752,25.6671218,0.48,39.89,2930.7183,,
+863,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:05:41.963534,2025-09-03T13:05:41.963534,0.0011017,0,39.84,2927.0448,,
+864,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:05:42.079467,2025-09-03T13:06:08.516932,26.4390489,0.41,39.89,2930.7183,,
+865,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:06:08.626962,2025-09-03T13:06:37.674862,29.0483309,0.7,40.19,2952.7593,,
+866,test_face.jpg,TRUE,,,,[WinError 10054] An existing connection was forcibly closed by the remote host,2025-09-03T13:06:37.738686,2025-09-03T13:06:37.836152,0.0991276,100.3,39.4,2894.718,,
+867,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:06:37.844483,2025-09-03T13:07:04.512712,26.6705172,0.46,39.89,2930.7183,,
+868,test_face1.jpg,FALSE,,,,,2025-09-03T13:07:04.578294,2025-09-03T13:07:04.650555,0.0704164,71.7,39.89,2930.7183,,
+869,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:07:04.690485,2025-09-03T13:07:04.693254,0.0026576,0,39.89,2930.7183,,
+870,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:07:04.798686,2025-09-03T13:07:33.360751,28.5613262,0.81,40.77,2995.3719,,
+871,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:07:33.428679,2025-09-03T13:07:59.642604,26.2143706,0.35,39.89,2930.7183,,
+872,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:07:59.726480,2025-09-03T13:08:26.050365,26.3218417,0.58,40,2938.8,,
+873,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:08:26.110248,2025-09-03T13:08:26.110248,0.0011274,0,40,2938.8,,
+874,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:08:26.210941,2025-09-03T13:08:52.493994,26.2818799,0.35,39.89,2930.7183,,
+875,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:08:52.587510,2025-09-03T13:09:20.880414,28.2923182,0.71,40.77,2995.3719,,
+876,test_face.jpg,TRUE,,,,,2025-09-03T13:09:20.890166,2025-09-03T13:09:20.996070,0.1057741,42.6,40.19,2952.7593,,
+877,test_face1.jpg,FALSE,,,,,2025-09-03T13:09:21.109960,2025-09-03T13:09:21.182036,0.0749098,71.7,37.95,2788.1865,,
+878,test_face.jpg,TRUE,,,,[WinError 10054] An existing connection was forcibly closed by the remote host,2025-09-03T13:09:21.221244,2025-09-03T13:09:21.320062,0.0985865,85.2,39.4,2894.718,,
+879,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:09:21.329983,2025-09-03T13:09:49.745709,28.4153842,0.69,40.19,2952.7593,,
+880,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:09:49.814666,2025-09-03T13:10:16.081825,26.2694588,0.52,40,2938.8,,
+881,test_face.jpg,TRUE,,,,,2025-09-03T13:10:16.089823,2025-09-03T13:10:16.195640,0.1045749,99.4,39.4,2894.718,,
+882,test_face1.jpg,FALSE,,,,,2025-09-03T13:10:16.199972,2025-09-03T13:10:16.268229,0.0687948,66.5,40,2938.8,,
+883,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:10:16.305795,2025-09-03T13:10:16.308667,0.0022607,0,40,2938.8,,
+884,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:10:16.415377,2025-09-03T13:10:42.655363,26.2381485,0.3,39.9,2931.453,,
+885,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:10:42.669709,2025-09-03T13:11:11.491997,28.8236153,0.64,40.78,2996.1066,,
+886,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:11:11.529611,2025-09-03T13:11:11.529611,0.0013498,0,39.99,2938.0653,,
+887,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:11:11.642279,2025-09-03T13:11:37.759927,26.1179764,0.47,39.92,2932.9224,,
+888,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:11:37.780173,2025-09-03T13:12:03.769462,25.9909163,0.72,39.92,2932.9224,,
+889,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:12:03.817913,2025-09-03T13:12:30.031811,26.2139358,0.4,39.92,2932.9224,,
+890,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:12:30.034339,2025-09-03T13:12:56.511380,26.4768019,0.47,39.92,2932.9224,,
+891,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:12:56.613691,2025-09-03T13:13:22.659914,26.0463405,0.55,40.01,2939.5347,,
+892,test_face.jpg,TRUE,,,,,2025-09-03T13:13:22.674798,2025-09-03T13:13:22.782646,0.1072048,100.3,37.97,2789.6559,,
+893,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:13:22.787876,2025-09-03T13:13:51.071785,28.2833036,0.59,40.77,2995.3719,,
+894,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:13:51.099122,2025-09-03T13:14:17.309124,26.2097072,0.53,39.92,2932.9224,,
+895,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:14:17.314776,2025-09-03T13:14:49.217519,31.9014003,0.43,41.18,3025.4946,,
+896,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:14:49.261735,2025-09-03T13:15:15.466866,26.2043372,0.64,40.77,2995.3719,,
+897,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:15:15.558847,2025-09-03T13:15:15.560954,0.0007915,0,39.98,2937.3306,,
+898,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:15:15.664934,2025-09-03T13:15:40.391012,24.7263683,0.5,39.92,2932.9224,,
+899,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:15:40.410738,2025-09-03T13:15:40.410738,0.0011216,0,39.93,2933.6571,,
+900,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:15:40.516885,2025-09-03T13:16:07.502975,26.9898091,0.8,41.19,3026.2293,,
+901,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:16:07.608492,2025-09-03T13:16:43.770577,36.1608698,0.41,40.79,2996.8413,,
+902,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:16:43.803342,2025-09-03T13:17:05.678614,21.8747474,0.36,40.29,2960.1063,,
+903,test_face1.jpg,FALSE,,,,,2025-09-03T13:17:05.686643,2025-09-03T13:17:05.748598,0.0616304,42.6,40.24,2956.4328,,
+904,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:17:05.792413,2025-09-03T13:17:26.830125,21.0380227,0.59,41.08,3018.1476,,
+905,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:17:26.863271,2025-09-03T13:17:40.215375,13.352387,0.57,41.08,3018.1476,,
+906,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:17:40.262958,2025-09-03T13:17:53.408348,13.145574,0.8,40.24,2956.4328,,
+907,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:17:53.430425,2025-09-03T13:18:07.275986,13.8452701,0.49,40.24,2956.4328,,
+908,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:18:07.294871,2025-09-03T13:18:20.638354,13.3429626,0.59,41.08,3018.1476,,
+909,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:18:20.708421,2025-09-03T13:18:31.873295,11.1643781,0.83,40.24,2956.4328,,
+910,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:18:31.980293,2025-09-03T13:18:44.519732,12.5384827,0.54,40.41,2968.9227,,
+911,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:18:44.551760,2025-09-03T13:18:57.065765,12.5134365,0.5,40.78,2996.1066,,
+912,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:18:57.066765,2025-09-03T13:18:57.067765,0.0006921,0,37.98,2790.3906,,
+913,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:18:57.176361,2025-09-03T13:19:08.876635,11.6993528,0.25,40.02,2940.2694,,
+914,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:19:08.979093,2025-09-03T13:19:08.979093,0.0006043,0,40.02,2940.2694,,
+915,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:19:09.089613,2025-09-03T13:19:09.089613,0.0007043,0,40.02,2940.2694,,
+916,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:19:09.200380,2025-09-03T13:19:20.951861,11.7519655,0.44,41.24,3029.9028,,
+917,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:19:21.006130,2025-09-03T13:19:21.006130,0.0006072,0,37.98,2790.3906,,
+918,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:19:21.123031,2025-09-03T13:19:21.123031,0.0005076,0,37.98,2790.3906,,
+919,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:19:21.239539,2025-09-03T13:19:32.573479,11.334139,0.38,39.93,2933.6571,,
+920,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:19:32.630888,2025-09-03T13:19:43.187713,10.5566171,0.42,40.03,2941.0041,,
+921,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:19:43.288302,2025-09-03T13:19:54.665957,11.3776166,0.28,41.24,3029.9028,,
+922,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:19:54.678670,2025-09-03T13:20:07.327558,12.6488155,0.99,40.79,2996.8413,,
+923,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:20:07.398724,2025-09-03T13:20:19.300677,11.9021695,0.41,40.03,2941.0041,,
+924,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:20:19.301680,2025-09-03T13:20:29.846882,10.5452138,0.44,39.93,2933.6571,,
+925,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:20:29.954299,2025-09-03T13:20:41.763570,11.8096407,0.53,40.79,2996.8413,,
+926,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:20:41.848315,2025-09-03T13:20:41.849328,0.0006615,0,39.99,2938.0653,,
+927,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:20:41.959141,2025-09-03T13:20:53.397679,11.4396081,0.69,40.79,2996.8413,,
+928,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:20:53.427783,2025-09-03T13:21:06.502459,13.0743814,0.34,39.93,2933.6571,,
+929,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:21:06.553542,2025-09-03T13:21:17.198507,10.6458531,0.86,40.03,2941.0041,,
+930,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:21:17.246121,2025-09-03T13:21:29.648640,12.4015369,0.5,41.24,3029.9028,,
+931,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:21:29.660765,2025-09-03T13:21:41.541141,11.8797082,0.26,39.93,2933.6571,,
+932,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:21:41.583183,2025-09-03T13:21:51.889702,10.3064672,0.6,39.93,2933.6571,,
+933,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:21:51.992129,2025-09-03T13:21:51.993335,0.0007213,0,39.93,2933.6571,,
+934,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:21:52.108573,2025-09-03T13:22:02.425763,10.3179379,0.6,39.93,2933.6571,,
+935,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:22:02.480859,2025-09-03T13:22:13.694533,11.2134118,0.56,41.2,3026.964,,
+936,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:22:13.805355,2025-09-03T13:22:24.772737,10.9667532,0.56,39.94,2934.3918,,
+937,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:22:24.804546,2025-09-03T13:22:24.804546,0.0006421,0,37.99,2791.1253,,
+938,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:22:24.922504,2025-09-03T13:22:24.922504,0.0005217,0,37.99,2791.1253,,
+939,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:22:25.037533,2025-09-03T13:22:35.685312,10.6474458,0.15,39.94,2934.3918,,
+940,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:22:35.787500,2025-09-03T13:22:35.788632,0.0005241,0,39.94,2934.3918,,
+941,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:22:35.897416,2025-09-03T13:22:47.616950,11.7199119,0.26,41.21,3027.6987,,
+942,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:22:47.708266,2025-09-03T13:23:00.749229,13.0403459,0.57,33.95,2494.3065,,
+943,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:23:00.784956,2025-09-03T13:23:11.263430,10.4794884,0.15,32.68,2400.9996,,
+944,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:23:11.303863,2025-09-03T13:23:23.951560,12.647945,0.62,33.95,2494.3065,,
+945,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:23:23.959495,2025-09-03T13:23:35.340830,11.3817383,0.28,33.95,2494.3065,,
+946,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:23:35.382892,2025-09-03T13:23:45.579892,10.1976426,0.46,32.68,2400.9996,,
+947,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:23:45.647527,2025-09-03T13:23:56.892200,11.2436094,0.28,33.95,2494.3065,,
+948,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:23:56.941295,2025-09-03T13:24:08.838965,11.8976731,0.75,33.95,2494.3065,,
+949,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:24:08.895607,2025-09-03T13:24:08.896787,0.000595,0,30.74,2258.4678,,
+950,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:24:09.004354,2025-09-03T13:24:20.696205,11.6912142,0.13,32.69,2401.7343,,
+951,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:24:20.788235,2025-09-03T13:24:31.960016,11.1712799,0.42,33.95,2494.3065,,
+952,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:24:32.019814,2025-09-03T13:24:43.301434,11.2807235,1.23,33.95,2494.3065,,
+953,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:24:43.382109,2025-09-03T13:24:55.500549,12.1176273,0.26,32.69,2401.7343,,
+954,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:24:55.536662,2025-09-03T13:25:07.983525,12.4462433,0.61,32.69,2401.7343,,
+955,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:25:07.989820,2025-09-03T13:25:20.449951,12.46019,0.25,32.69,2401.7343,,
+956,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:25:20.474624,2025-09-03T13:25:32.528852,12.0536869,0.75,32.78,2408.3466,,
+957,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:25:32.553054,2025-09-03T13:25:32.553054,0.0005316,0,32.78,2408.3466,,
+958,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:25:32.665489,2025-09-03T13:25:49.523137,16.8579059,0.49,32.69,2401.7343,,
+959,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:25:49.629925,2025-09-03T13:25:49.630922,0.0007758,0,32.69,2401.7343,,
+960,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:25:49.738607,2025-09-03T13:25:49.738607,0.0006529,0,30.74,2258.4678,,
+961,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:25:49.851084,2025-09-03T13:26:02.024385,12.1729509,0.51,33.54,2464.1838,,
+962,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:26:02.124610,2025-09-03T13:26:13.155978,11.0311687,0.7,32.7,2402.469,,
+963,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:26:13.230567,2025-09-03T13:26:26.035765,12.8058746,0.64,33.96,2495.0412,,
+964,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:26:26.136329,2025-09-03T13:26:36.349172,10.2121711,0.66,32.79,2409.0813,,
+965,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:26:36.413272,2025-09-03T13:26:48.327982,11.9143003,0.52,34,2497.98,,
+966,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:26:48.424461,2025-09-03T13:26:59.702574,11.2777774,0.56,33.55,2464.9185,,
+967,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:26:59.739208,2025-09-03T13:27:10.969886,11.2312125,0.69,33.55,2464.9185,,
+968,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:27:11.051726,2025-09-03T13:27:11.051726,0.0005545,0,32.76,2406.8772,,
+969,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:27:11.161375,2025-09-03T13:27:22.615173,11.4531916,0.14,32.7,2402.469,,
+970,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:27:22.667022,2025-09-03T13:27:33.003968,10.3363598,0.65,32.7,2402.469,,
+971,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:27:33.036026,2025-09-03T13:27:43.494945,10.4585566,0.43,32.8,2409.816,,
+972,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:27:43.570472,2025-09-03T13:27:54.091688,10.5211089,0.15,31.34,2302.5498,,
+973,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:27:54.146154,2025-09-03T13:28:05.424035,11.2777181,0.52,32.6,2395.122,,
+974,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:28:05.426687,2025-09-03T13:28:05.427682,0.0006282,0,31.81,2337.0807,,
+975,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:28:05.536824,2025-09-03T13:28:05.537951,0.0005681,0,31.81,2337.0807,,
+976,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:28:05.646210,2025-09-03T13:28:05.646210,0.0007651,0,31.81,2337.0807,,
+977,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:28:05.751537,2025-09-03T13:28:05.754245,0.0011575,14.3,31.81,2337.0807,,
+978,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:28:05.865811,2025-09-03T13:28:05.866794,0.0010527,0,31.81,2337.0807,,
+979,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:28:05.974406,2025-09-03T13:28:17.012734,11.0393469,0.14,32.6,2395.122,,
+980,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:28:17.083888,2025-09-03T13:28:29.576644,12.4922532,0.25,32.6,2395.122,,
+981,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:28:29.680465,2025-09-03T13:28:39.914890,10.2351805,0.33,31.34,2302.5498,,
+982,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:28:39.943230,2025-09-03T13:28:39.944229,0.0006059,0,31.34,2302.5498,,
+983,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:28:40.052070,2025-09-03T13:28:50.362070,10.3106653,1.03,31.43,2309.1621,,
+984,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:28:50.394959,2025-09-03T13:28:50.395966,0.0006943,0,31.43,2309.1621,,
+985,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:28:50.505676,2025-09-03T13:29:00.661743,10.1553675,0.3,31.34,2302.5498,,
+986,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:29:00.769469,2025-09-03T13:29:11.400515,10.6309945,0.44,31.43,2309.1621,,
+987,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:29:11.483947,2025-09-03T13:29:24.320402,12.8354215,0.73,31.34,2302.5498,,
+988,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:29:24.334718,2025-09-03T13:29:24.335719,0.0007897,0,29.39,2159.2833,,
+989,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:29:24.454403,2025-09-03T13:29:36.285923,11.8315562,0.39,32.19,2364.9993,,
+990,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:29:36.371421,2025-09-03T13:29:47.275165,10.9027651,0.62,31.44,2309.8968,,
+991,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:29:47.277177,2025-09-03T13:30:01.160786,13.8835481,0.6,32.65,2398.7955,,
+992,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:30:01.225072,2025-09-03T13:30:13.369098,12.1432081,0.51,31.44,2309.8968,,
+993,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:30:13.473841,2025-09-03T13:30:25.748449,12.2739894,0.38,31.44,2309.8968,,
+994,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:30:25.819670,2025-09-03T13:30:38.816682,12.9968559,0.6,32.2,2365.734,,
+995,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:30:38.865048,2025-09-03T13:30:54.143228,15.2773486,0.27,31.44,2309.8968,,
+996,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:30:54.238332,2025-09-03T13:30:54.238332,0.000597,12.5,31.44,2309.8968,,
+997,test_face1.jpg,FALSE,fail,,None,,2025-09-03T13:30:54.353674,2025-09-03T13:31:04.773579,10.4200121,0.3,31.35,2303.2845,,
+998,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:31:04.803280,2025-09-03T13:31:04.803280,0.0005958,0,29.4,2160.018,,
+999,test_face11.jpg,,,,,"OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgcodecs\src\loadsave.cpp:1596: error: (-215:Assertion failed) !_img.empty() in function 'cv::imencodeWithMetadata'
+",2025-09-03T13:31:04.909850,2025-09-03T13:31:04.910916,0.0005958,0,29.4,2160.018,,
+1000,test_face.jpg,TRUE,ok,,None,,2025-09-03T13:31:05.019272,2025-09-03T13:31:16.251047,11.2321997,0.75,32.2,2365.734,,
